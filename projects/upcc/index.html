@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>upcc.pt · Eduardo Alves</title>
-  <meta name="description" content="A self-protection app for the parish of Caranguejeira, in Leiria: today&#x27;s warnings, what to do in an emergency and a family plan, in an app anyone can install straight from the website.">
+  <meta name="description" content="A self-protection app for the parish of Caranguejeira, in Leiria: today&#x27;s risk and forecast, what to do in an emergency, push alerts, a way to report problems and an AI assistant you can talk to, in an app anyone installs straight from the website.">
   <meta name="theme-color" content="#0a0b09">
   <meta property="og:type" content="article">
   <meta property="og:title" content="upcc.pt · Eduardo Alves">
-  <meta property="og:description" content="A self-protection app for the parish of Caranguejeira, in Leiria: today&#x27;s warnings, what to do in an emergency and a family plan, in an app anyone can install straight from the website.">
+  <meta property="og:description" content="A self-protection app for the parish of Caranguejeira, in Leiria: today&#x27;s risk and forecast, what to do in an emergency, push alerts, a way to report problems and an AI assistant you can talk to, in an app anyone installs straight from the website.">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,12 +59,12 @@
     <header class="proj-hero wrap">
       <a class="proj-back" href="../../#products"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.back">All work</span></a>
       <h1 class="hero__title proj__title">upcc.pt</h1>
-      <p class="proj__lead" data-i18n="pg.27">A self-protection app for the parish of Caranguejeira, in Leiria: today&#x27;s warnings, what to do in an emergency and a family plan, in an app anyone can install straight from the website.</p>
+      <p class="proj__lead" data-i18n="pg.34">A self-protection app for the parish of Caranguejeira, in Leiria: today&#x27;s risk and forecast, what to do in an emergency, push alerts, a way to report problems and an AI assistant you can talk to, in an app anyone installs straight from the website.</p>
       <dl class="proj__facts">
         <div><dt><span data-i18n="pg.1">Role</span></dt><dd><span data-i18n="pg.2">Outside developer for the local civil protection unit</span></dd></div>
         <div><dt><span data-i18n="pg.3">Client</span></dt><dd><span data-i18n="pg.4">Unidade Local de Proteção Civil de Caranguejeira</span></dd></div>
-        <div><dt><span data-i18n="pg.5">Status</span></dt><dd><span data-i18n="pg.6">Live, installable on Android and iPhone</span></dd></div>
-        <div class="proj__stack"><dt data-i18n="proj.stack">Stack</dt><dd><ul class="chips"><li>PWA</li><li>JavaScript</li><li>Service worker</li><li>GitHub Actions</li><li>GitHub Pages</li><li>Pages CMS</li><li>IPMA</li><li>Fogos.pt</li></ul></dd></div>
+        <div><dt><span data-i18n="pg.5">Status</span></dt><dd><span data-i18n="pg.6">Live, version 0.16, installable on Android and iPhone</span></dd></div>
+        <div class="proj__stack"><dt data-i18n="proj.stack">Stack</dt><dd><ul class="chips"><li>PWA</li><li>JavaScript</li><li>Supabase</li><li>Claude API</li><li>Web Push</li><li>GitHub Actions</li><li>Pages CMS</li><li>IPMA</li><li>Open-Meteo</li><li>OpenStreetMap</li></ul></dd></div>
       </dl>
       <div class="proj__actions">
         <a class="btn btn--lime" href="https://upcc.pt" target="_blank" rel="noopener"><span data-i18n="pg.7">Visit upcc.pt</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a><a class="btn btn--ghost" href="#contact" data-i18n="proj.cta">Build something like this</a>
@@ -72,38 +72,43 @@
     </header>
 
     <figure class="proj-cover proj-cover--phones wrap" data-reveal>
-      <img class="proj-cover__phone" src="../../assets/projects/upcc/home.webp" width="600" height="1298" decoding="async" alt="upcc.pt home: no warnings and no fires nearby" data-i18n-attr="alt:pg.28">
-      <img class="proj-cover__phone" src="../../assets/projects/upcc/avisos.webp" width="600" height="1298" decoding="async" alt="Weather warnings for the Leiria district" data-i18n-attr="alt:pg.29">
-      <img class="proj-cover__phone" src="../../assets/projects/upcc/agir.webp" width="600" height="1298" decoding="async" alt="What to do if…: one guide per risk" data-i18n-attr="alt:pg.30">
+      <img class="proj-cover__phone" src="../../assets/projects/upcc/home.webp" width="600" height="1298" decoding="async" alt="upcc.pt home turned red: an active wildfire 7.7 km away" data-i18n-attr="alt:pg.35">
+      <img class="proj-cover__phone" src="../../assets/projects/upcc/assistant.webp" width="600" height="1298" decoding="async" alt="The assistant: suggested questions, typed or spoken" data-i18n-attr="alt:pg.36">
+      <img class="proj-cover__phone" src="../../assets/projects/upcc/map.webp" width="600" height="1298" decoding="async" alt="The parish map with fires, meeting points and closed roads" data-i18n-attr="alt:pg.37">
     </figure>
 
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.9">Why</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.10">Why</h2>
       <div class="proj-sec__body">
         <p data-i18n="pg.8">When a storm or a wildfire hits, people need clear, local information fast, often on a bad connection. I built this app for the Unidade Local de Proteção Civil de Caranguejeira as an outside developer: the unit owns the content and the message, I build and run the app.</p>
+        <p data-i18n="pg.9">It started as an offline guide. After a planning meeting with the unit at the end of November, it gained a forecast for the parish itself, a map that works without internet, push alerts, reports from residents, an admin area and an AI assistant, in about a week.</p>
       </div>
     </section>
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.15">What it does</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.18">What it does</h2>
       <div class="proj-sec__body">
         <ul class="proj-list">
-          <li data-i18n="pg.10">Home shows the situation now: IPMA weather warnings for the district and active wildfires from Fogos.pt.</li>
-          <li data-i18n="pg.11">&#x27;What to do if…&#x27; guides for earthquakes, rural fires, floods, extreme heat, storms, cold and more, written from official guidance.</li>
-          <li data-i18n="pg.12">Emergency kit and grab-bag checklists that adjust to how many people live in the house, and a family plan with meeting points.</li>
-          <li data-i18n="pg.13">A drill timer and a short quiz to practise, plus &#x27;warn the family&#x27;, which sends your location by text message.</li>
-          <li data-i18n="pg.14">A call-112 button always at the bottom of the screen.</li>
+          <li data-i18n="pg.11">Home shows the most serious local risk first: red for a fire within 10 km, then IPMA warnings, then green, with today&#x27;s weather in the corner.</li>
+          <li data-i18n="pg.12">A forecast for Caranguejeira itself, with day cards and an hour slider for rain and gusts that shows the advice when they get dangerous.</li>
+          <li data-i18n="pg.13">An AI assistant you can type or talk to: short answers in European Portuguese drawn only from the app&#x27;s content, buttons to the right screens and tap-to-call numbers, a red Call 112 button when it spots an emergency, and answers read aloud.</li>
+          <li data-i18n="pg.14">Push alerts by topic: a fire within 10 km, IPMA warnings, heavy rain in the next 12 hours, notices from the unit and the status of your own reports.</li>
+          <li data-i18n="pg.15">Report a situation, such as a fallen tree, a blocked road or flooding, with a photo and the place, and send suggestions; decided suggestions are published.</li>
+          <li data-i18n="pg.16">A parish map with fires, meeting points, reference places and closed roads that still works without internet.</li>
+          <li data-i18n="pg.17">&#x27;What to do if…&#x27; guides, emergency kit and grab-bag checklists, a family plan, a drill timer, &#x27;warn the family&#x27; by text message, and a Call 112 button always at the bottom.</li>
         </ul>
       </div>
     </section>
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.26">Under the hood</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.33">Under the hood</h2>
       <div class="proj-sec__body">
         <dl class="spec proj-spec">
-          <div><dt><span data-i18n="pg.16">App</span></dt><dd><span data-i18n="pg.17">Plain HTML, CSS and JavaScript, no framework; a service worker caches it so it opens without a connection</span></dd></div>
-          <div><dt><span data-i18n="pg.18">Content</span></dt><dd><span data-i18n="pg.19">Kit, contacts, guides and texts are JSON files the unit&#x27;s editors change through Pages CMS forms; each save is a commit, live about a minute later</span></dd></div>
-          <div><dt><span data-i18n="pg.20">Wildfires</span></dt><dd><span data-i18n="pg.21">A GitHub Actions job fetches the Fogos.pt API every 10 minutes with a secret key, so the key never reaches the public app; an external timer keeps it on schedule</span></dd></div>
-          <div><dt><span data-i18n="pg.22">Trust</span></dt><dd><span data-i18n="pg.23">Only contacts the unit has confirmed show a number and can be called</span></dd></div>
-          <div><dt><span data-i18n="pg.24">Hosting</span></dt><dd><span data-i18n="pg.25">GitHub Pages on its own domain with HTTPS; installs on Android with one tap and on iPhone with a short guide</span></dd></div>
+          <div><dt><span data-i18n="pg.19">App</span></dt><dd><span data-i18n="pg.20">Plain HTML, CSS and JavaScript, no framework; a service worker caches it so it opens without a connection</span></dd></div>
+          <div><dt><span data-i18n="pg.21">Server</span></dt><dd><span data-i18n="pg.22">Supabase: Postgres with row-level security for reports, suggestions, road closures and admins, private photo storage, and an admin area with sign-in</span></dd></div>
+          <div><dt><span data-i18n="pg.23">Assistant</span></dt><dd><span data-i18n="pg.24">A Supabase Edge Function calls Claude, Haiku by default: the app&#x27;s content as a cached prompt of about 9,400 tokens plus the live situation, and a JSON answer whose links and phone numbers can only be the app&#x27;s own. A monthly spend cap, hourly limits, no messages stored; the admin tab shows spend and usage</span></dd></div>
+          <div><dt><span data-i18n="pg.25">Alerts</span></dt><dd><span data-i18n="pg.26">Web Push: a database trigger starts a GitHub Actions job that sends a unit notice in about a minute, with a 10-minute check as the fallback</span></dd></div>
+          <div><dt><span data-i18n="pg.27">Data</span></dt><dd><span data-i18n="pg.28">Fires from Fogos.pt and the forecast from Open-Meteo, fetched every 10 minutes by GitHub Actions so no key reaches the public app; IPMA for warnings, earthquakes and fire risk</span></dd></div>
+          <div><dt><span data-i18n="pg.29">Map</span></dt><dd><span data-i18n="pg.30">The parish&#x27;s roads, rivers and 97 place names saved from OpenStreetMap (about 105 KB) and drawn by the app&#x27;s own renderer, so the map works offline</span></dd></div>
+          <div><dt><span data-i18n="pg.31">Content</span></dt><dd><span data-i18n="pg.32">Kit, contacts, guides and texts are JSON files the unit&#x27;s editors change through Pages CMS forms; each save is a commit, live about a minute later</span></dd></div>
         </dl>
       </div>
     </section>
@@ -112,60 +117,88 @@
       <h2 id="gallery-title" data-i18n="proj.gallery" data-reveal>Screens</h2>
       <div class="shots">
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Home: no warnings, no fires nearby, and how prepared your family is." data-i18n-attr="aria-label:pg.32">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Home: the most serious local risk comes first, here a real wildfire 7.7 km away when this was captured." data-i18n-attr="aria-label:pg.39">
             <img src="../../assets/projects/upcc/home.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.31">Home: no warnings, no fires nearby, and how prepared your family is.</figcaption>
+          <figcaption data-i18n="pg.38">Home: the most serious local risk comes first, here a real wildfire 7.7 km away when this was captured.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: IPMA weather warnings for the district, for the next three days." data-i18n-attr="aria-label:pg.34">
-            <img src="../../assets/projects/upcc/avisos.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The assistant: type or speak, with suggested questions to start." data-i18n-attr="aria-label:pg.41">
+            <img src="../../assets/projects/upcc/assistant.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.33">IPMA weather warnings for the district, for the next three days.</figcaption>
+          <figcaption data-i18n="pg.40">The assistant: type or speak, with suggested questions to start.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Active wildfires in the Leiria district, from Fogos.pt." data-i18n-attr="aria-label:pg.36">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: IPMA warnings, today&#x27;s fire risk and the forecast for the parish." data-i18n-attr="aria-label:pg.43">
+            <img src="../../assets/projects/upcc/forecast.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.42">IPMA warnings, today&#x27;s fire risk and the forecast for the parish.</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The parish map, stored on the phone so it works offline." data-i18n-attr="aria-label:pg.45">
+            <img src="../../assets/projects/upcc/map.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.44">The parish map, stored on the phone so it works offline.</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Push alerts, chosen by topic." data-i18n-attr="aria-label:pg.47">
+            <img src="../../assets/projects/upcc/notifications.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.46">Push alerts, chosen by topic.</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Reporting a situation to the unit, with a photo and the place." data-i18n-attr="aria-label:pg.49">
+            <img src="../../assets/projects/upcc/report.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.48">Reporting a situation to the unit, with a photo and the place.</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Active wildfires in the Leiria district, from Fogos.pt." data-i18n-attr="aria-label:pg.51">
             <img src="../../assets/projects/upcc/fogos.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.35">Active wildfires in the Leiria district, from Fogos.pt.</figcaption>
+          <figcaption data-i18n="pg.50">Active wildfires in the Leiria district, from Fogos.pt.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: What to do if…: one guide per risk." data-i18n-attr="aria-label:pg.38">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: What to do if…: one guide per risk." data-i18n-attr="aria-label:pg.53">
             <img src="../../assets/projects/upcc/agir.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.37">What to do if…: one guide per risk.</figcaption>
+          <figcaption data-i18n="pg.52">What to do if…: one guide per risk.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Emergency kit: a checklist that adjusts to the household." data-i18n-attr="aria-label:pg.40">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Emergency kit: a checklist that adjusts to the household." data-i18n-attr="aria-label:pg.55">
             <img src="../../assets/projects/upcc/kit.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.39">Emergency kit: a checklist that adjusts to the household.</figcaption>
+          <figcaption data-i18n="pg.54">Emergency kit: a checklist that adjusts to the household.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Grab bag: what to take if you have to leave in minutes." data-i18n-attr="aria-label:pg.42">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Grab bag: what to take if you have to leave in minutes." data-i18n-attr="aria-label:pg.57">
             <img src="../../assets/projects/upcc/mochila.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.41">Grab bag: what to take if you have to leave in minutes.</figcaption>
+          <figcaption data-i18n="pg.56">Grab bag: what to take if you have to leave in minutes.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Family plan: who lives with you and what each person needs." data-i18n-attr="aria-label:pg.44">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Family plan: who lives with you and what each person needs." data-i18n-attr="aria-label:pg.59">
             <img src="../../assets/projects/upcc/plano.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.43">Family plan: who lives with you and what each person needs.</figcaption>
+          <figcaption data-i18n="pg.58">Family plan: who lives with you and what each person needs.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Drill mode with a timer." data-i18n-attr="aria-label:pg.46">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Drill mode with a timer." data-i18n-attr="aria-label:pg.61">
             <img src="../../assets/projects/upcc/simulacro.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.45">Drill mode with a timer.</figcaption>
+          <figcaption data-i18n="pg.60">Drill mode with a timer.</figcaption>
         </figure>
       </div>
     </section>
@@ -224,7 +257,7 @@
   </dialog>
 
   <script src="../../js/i18n.js"></script>
-  <script>window.I18N_PT_PAGE = {"meta.title": "upcc.pt · Eduardo Alves", "meta.desc": "Uma app de autoproteção para a freguesia de Caranguejeira, em Leiria: os avisos do dia, o que fazer numa emergência e um plano familiar, numa app que qualquer pessoa instala diretamente a partir do site.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Programador externo para a unidade local de proteção civil", "pg.3": "Cliente", "pg.4": "Unidade Local de Proteção Civil de Caranguejeira", "pg.5": "Estado", "pg.6": "No ar, instalável em Android e iPhone", "pg.7": "Visitar upcc.pt", "pg.8": "Quando chega uma tempestade ou um incêndio, as pessoas precisam de informação clara e local, depressa, muitas vezes com pouca rede. Construí esta app para a Unidade Local de Proteção Civil de Caranguejeira como programador externo: o conteúdo e a mensagem são da unidade, eu construo e mantenho a app.", "pg.9": "Porquê", "pg.10": "O início mostra a situação agora: avisos do IPMA para o distrito e incêndios ativos do Fogos.pt.", "pg.11": "Guias «O que fazer se…» para sismos, incêndios rurais, cheias, calor extremo, tempestades, frio e outros, escritos a partir das orientações oficiais.", "pg.12": "Listas do kit de emergência e da mochila que se ajustam a quantas pessoas vivem em casa, e um plano familiar com pontos de encontro.", "pg.13": "Um cronómetro de simulacro e um pequeno quiz para treinar, e «avisar a família», que envia a tua localização por SMS.", "pg.14": "Um botão para ligar 112 sempre no fundo do ecrã.", "pg.15": "O que faz", "pg.16": "App", "pg.17": "HTML, CSS e JavaScript simples, sem framework; um service worker guarda-a em cache para abrir sem rede", "pg.18": "Conteúdo", "pg.19": "Kit, contactos, guias e textos são ficheiros JSON que os editores da unidade alteram em formulários do Pages CMS; cada gravação é um commit, publicado cerca de um minuto depois", "pg.20": "Incêndios", "pg.21": "Uma tarefa no GitHub Actions vai buscar a API do Fogos.pt de 10 em 10 minutos com uma chave secreta, para a chave nunca chegar à app pública; um temporizador externo mantém o horário", "pg.22": "Confiança", "pg.23": "Só os contactos confirmados pela unidade mostram número e podem ser chamados", "pg.24": "Alojamento", "pg.25": "GitHub Pages com domínio próprio e HTTPS; instala-se no Android com um toque e no iPhone com um pequeno guia", "pg.26": "Por dentro", "pg.27": "Uma app de autoproteção para a freguesia de Caranguejeira, em Leiria: os avisos do dia, o que fazer numa emergência e um plano familiar, numa app que qualquer pessoa instala diretamente a partir do site.", "pg.28": "Início do upcc.pt: sem avisos nem incêndios perto", "pg.29": "Avisos do tempo para o distrito de Leiria", "pg.30": "O que fazer se…: um guia por risco", "pg.31": "Início: sem avisos, sem incêndios perto, e quão preparada está a família.", "pg.32": "Ampliar: Início: sem avisos, sem incêndios perto, e quão preparada está a família.", "pg.33": "Avisos do IPMA para o distrito, nos próximos três dias.", "pg.34": "Ampliar: Avisos do IPMA para o distrito, nos próximos três dias.", "pg.35": "Incêndios ativos no distrito de Leiria, do Fogos.pt.", "pg.36": "Ampliar: Incêndios ativos no distrito de Leiria, do Fogos.pt.", "pg.37": "O que fazer se…: um guia por risco.", "pg.38": "Ampliar: O que fazer se…: um guia por risco.", "pg.39": "Kit de emergência: uma lista que se ajusta ao agregado.", "pg.40": "Ampliar: Kit de emergência: uma lista que se ajusta ao agregado.", "pg.41": "Mochila: o que levar se tiveres de sair em minutos.", "pg.42": "Ampliar: Mochila: o que levar se tiveres de sair em minutos.", "pg.43": "Plano da família: quem vive contigo e o que cada pessoa precisa.", "pg.44": "Ampliar: Plano da família: quem vive contigo e o que cada pessoa precisa.", "pg.45": "Simulacro com cronómetro.", "pg.46": "Ampliar: Simulacro com cronómetro."};</script>
+  <script>window.I18N_PT_PAGE = {"meta.title": "upcc.pt · Eduardo Alves", "meta.desc": "Uma app de autoproteção para a freguesia de Caranguejeira, em Leiria: o risco e a previsão do dia, o que fazer numa emergência, alertas no telemóvel, uma forma de reportar problemas e um assistente de IA com quem se pode falar, numa app que qualquer pessoa instala diretamente a partir do site.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Programador externo para a unidade local de proteção civil", "pg.3": "Cliente", "pg.4": "Unidade Local de Proteção Civil de Caranguejeira", "pg.5": "Estado", "pg.6": "No ar, versão 0.16, instalável em Android e iPhone", "pg.7": "Visitar upcc.pt", "pg.8": "Quando chega uma tempestade ou um incêndio, as pessoas precisam de informação clara e local, depressa, muitas vezes com pouca rede. Construí esta app para a Unidade Local de Proteção Civil de Caranguejeira como programador externo: o conteúdo e a mensagem são da unidade, eu construo e mantenho a app.", "pg.9": "Começou como um guia offline. Depois de uma reunião de planeamento com a unidade no fim de novembro, ganhou uma previsão para a própria freguesia, um mapa que funciona sem internet, alertas no telemóvel, relatos dos moradores, uma área de administração e um assistente de IA, em cerca de uma semana.", "pg.10": "Porquê", "pg.11": "O início mostra primeiro o risco local mais grave: vermelho para um incêndio a menos de 10 km, depois os avisos do IPMA, depois verde, com o tempo de hoje ao canto.", "pg.12": "Uma previsão para a própria Caranguejeira, com cartões por dia e um seletor por hora para chuva e rajadas que mostra o que fazer quando ficam perigosas.", "pg.13": "Um assistente de IA a quem se escreve ou fala: respostas curtas em português europeu tiradas só do conteúdo da app, botões para os ecrãs certos e números para tocar e ligar, um botão vermelho Ligar 112 quando deteta uma emergência, e respostas lidas em voz alta.", "pg.14": "Alertas no telemóvel por tema: um incêndio a menos de 10 km, avisos do IPMA, chuva forte nas próximas 12 horas, avisos da unidade e o estado dos teus relatos.", "pg.15": "Reportar uma situação, como uma árvore caída, uma estrada cortada ou uma inundação, com fotografia e local, e enviar sugestões; as sugestões decididas ficam públicas.", "pg.16": "Um mapa da freguesia com incêndios, pontos de encontro, locais de referência e estradas cortadas, que funciona sem internet.", "pg.17": "Guias «O que fazer se…», listas do kit e da mochila, plano familiar, cronómetro de simulacro, «avisar a família» por SMS e um botão Ligar 112 sempre no fundo do ecrã.", "pg.18": "O que faz", "pg.19": "App", "pg.20": "HTML, CSS e JavaScript simples, sem framework; um service worker guarda-a em cache para abrir sem rede", "pg.21": "Servidor", "pg.22": "Supabase: Postgres com segurança por linha para relatos, sugestões, estradas cortadas e administradores, armazenamento privado de fotografias e uma área de administração com autenticação", "pg.23": "Assistente", "pg.24": "Uma Edge Function do Supabase chama o Claude, Haiku por omissão: o conteúdo da app como prompt em cache de cerca de 9400 tokens mais a situação atual, e uma resposta JSON cujos links e números só podem ser os da própria app. Limite de gasto mensal, limites por hora, nenhuma mensagem guardada; o separador de administração mostra gastos e utilização", "pg.25": "Alertas", "pg.26": "Web Push: um trigger na base de dados lança uma tarefa no GitHub Actions que envia um aviso da unidade em cerca de um minuto, com uma verificação de 10 em 10 minutos como recurso", "pg.27": "Dados", "pg.28": "Incêndios do Fogos.pt e previsão do Open-Meteo, obtidos de 10 em 10 minutos pelo GitHub Actions para nenhuma chave chegar à app pública; IPMA para avisos, sismos e risco de incêndio", "pg.29": "Mapa", "pg.30": "As estradas, rios e 97 topónimos da freguesia guardados a partir do OpenStreetMap (cerca de 105 KB) e desenhados pela própria app, para o mapa funcionar offline", "pg.31": "Conteúdo", "pg.32": "Kit, contactos, guias e textos são ficheiros JSON que os editores da unidade alteram em formulários do Pages CMS; cada gravação é um commit, publicado cerca de um minuto depois", "pg.33": "Por dentro", "pg.34": "Uma app de autoproteção para a freguesia de Caranguejeira, em Leiria: o risco e a previsão do dia, o que fazer numa emergência, alertas no telemóvel, uma forma de reportar problemas e um assistente de IA com quem se pode falar, numa app que qualquer pessoa instala diretamente a partir do site.", "pg.35": "Início do upcc.pt a vermelho: um incêndio ativo a 7,7 km", "pg.36": "O assistente: perguntas sugeridas, escritas ou faladas", "pg.37": "O mapa da freguesia com incêndios, pontos de encontro e estradas cortadas", "pg.38": "Início: primeiro o risco local mais grave, aqui um incêndio real a 7,7 km no momento da captura.", "pg.39": "Ampliar: Início: primeiro o risco local mais grave, aqui um incêndio real a 7,7 km no momento da captura.", "pg.40": "O assistente: escreve ou fala, com perguntas sugeridas para começar.", "pg.41": "Ampliar: O assistente: escreve ou fala, com perguntas sugeridas para começar.", "pg.42": "Avisos do IPMA, risco de incêndio de hoje e a previsão para a freguesia.", "pg.43": "Ampliar: Avisos do IPMA, risco de incêndio de hoje e a previsão para a freguesia.", "pg.44": "O mapa da freguesia, guardado no telemóvel para funcionar offline.", "pg.45": "Ampliar: O mapa da freguesia, guardado no telemóvel para funcionar offline.", "pg.46": "Alertas no telemóvel, escolhidos por tema.", "pg.47": "Ampliar: Alertas no telemóvel, escolhidos por tema.", "pg.48": "Reportar uma situação à unidade, com fotografia e local.", "pg.49": "Ampliar: Reportar uma situação à unidade, com fotografia e local.", "pg.50": "Incêndios ativos no distrito de Leiria, do Fogos.pt.", "pg.51": "Ampliar: Incêndios ativos no distrito de Leiria, do Fogos.pt.", "pg.52": "O que fazer se…: um guia por risco.", "pg.53": "Ampliar: O que fazer se…: um guia por risco.", "pg.54": "Kit de emergência: uma lista que se ajusta ao agregado.", "pg.55": "Ampliar: Kit de emergência: uma lista que se ajusta ao agregado.", "pg.56": "Mochila: o que levar se tiveres de sair em minutos.", "pg.57": "Ampliar: Mochila: o que levar se tiveres de sair em minutos.", "pg.58": "Plano da família: quem vive contigo e o que cada pessoa precisa.", "pg.59": "Ampliar: Plano da família: quem vive contigo e o que cada pessoa precisa.", "pg.60": "Simulacro com cronómetro.", "pg.61": "Ampliar: Simulacro com cronómetro."};</script>
   <script src="../../js/main.js"></script>
 </body>
 </html>

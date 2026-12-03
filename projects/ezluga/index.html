@@ -59,7 +59,7 @@
     <header class="proj-hero wrap">
       <a class="proj-back" href="../../#products"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.back">All work</span></a>
       <h1 class="hero__title proj__title">EZLuga</h1>
-      <p class="proj__lead" data-i18n="pg.32">A marketplace where people and companies in Portugal rent out equipment they already own, from a drill to a mini excavator. I co-founded it with a friend and built the product end to end.</p>
+      <p class="proj__lead" data-i18n="pg.35">A marketplace where people and companies in Portugal rent out equipment they already own, from a drill to a mini excavator. I co-founded it with a friend and built the product end to end.</p>
       <dl class="proj__facts">
         <div><dt><span data-i18n="pg.1">Role</span></dt><dd><span data-i18n="pg.2">Co-founder &amp; developer</span></dd></div>
         <div><dt><span data-i18n="pg.3">Team</span></dt><dd><span data-i18n="pg.4">Two co-founders</span></dd></div>
@@ -72,7 +72,7 @@
     </header>
 
     <figure class="proj-cover wrap" data-reveal>
-      <img src="../../assets/projects/ezluga/hero.webp" width="1600" height="1000" decoding="async" fetchpriority="high" alt="EZLuga home page: search, equipment categories and EZLuga Ads" data-i18n-attr="alt:pg.33">
+      <img src="../../assets/projects/ezluga/hero.webp" width="1600" height="1000" decoding="async" fetchpriority="high" alt="EZLuga home page: search, equipment categories and EZLuga Ads" data-i18n-attr="alt:pg.36">
     </figure>
 
     <section class="proj-sec wrap" data-reveal>
@@ -82,35 +82,37 @@
       </div>
     </section>
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.16">What I built</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.17">What I built</h2>
       <div class="proj-sec__body">
         <ul class="proj-list">
-          <li data-i18n="pg.10">Public site in Portuguese, English and Spanish: search by district, category and price, listing pages, favourites, reviews, reports and verified profiles.</li>
-          <li data-i18n="pg.11">A step-by-step listing wizard that works on a phone and only asks you to sign in when you publish.</li>
-          <li data-i18n="pg.12">A request list: add several items, choose the dates and send everything in one go.</li>
-          <li data-i18n="pg.13">EZLuga Facilita: when a search finds nothing, describe what you need and the team looks for it.</li>
-          <li data-i18n="pg.14">A staff admin with three role levels: users, listings, reports, reviews, revenue, promotions, a supplier map and an audit log.</li>
-          <li data-i18n="pg.15">EZLuga Ads, paid placements for brands, and ZÉ, an AI assistant in testing that asks a few questions, recommends the right machine, searches live listings and drafts the request.</li>
+          <li data-i18n="pg.10">Public site in Portuguese, English and Spanish that also installs on the phone as an app: search by district, category and price, sort by nearest, listing pages, favourites, reviews, reports and verified profiles.</li>
+          <li data-i18n="pg.11">Companies answer requests on EZLuga itself: the request email carries a signed link that opens the request without signing in, with ready-made replies and call and email buttons; signed-in owners get a board that tracks each request from unread to rented.</li>
+          <li data-i18n="pg.12">A step-by-step listing wizard that works on a phone and only asks you to sign in when you publish.</li>
+          <li data-i18n="pg.13">A request list: add several items, choose the dates and send everything in one go.</li>
+          <li data-i18n="pg.14">EZLuga Facilita: when a search finds nothing, describe what you need and the team looks for it.</li>
+          <li data-i18n="pg.15">A staff admin with three role levels: users, listings, reports, reviews, revenue, promotions, a supplier map and an audit log.</li>
+          <li data-i18n="pg.16">EZLuga Ads, paid placements for brands, and ZÉ, an AI assistant in testing that asks a few questions, recommends the right machine, searches live listings and drafts the request.</li>
         </ul>
       </div>
     </section>
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.29">Under the hood</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.32">Under the hood</h2>
       <div class="proj-sec__body">
         <dl class="spec proj-spec">
-          <div><dt><span data-i18n="pg.17">Site</span></dt><dd><span data-i18n="pg.18">React 18, TypeScript, Vite, TanStack Query, shadcn/ui and Tailwind; its own i18n with a test that keeps the three languages in sync</span></dd></div>
-          <div><dt><span data-i18n="pg.19">Admin</span></dt><dd><span data-i18n="pg.20">React 19 and TypeScript with Recharts; every permission is enforced by the API, not the browser</span></dd></div>
-          <div><dt><span data-i18n="pg.21">API</span></dt><dd><span data-i18n="pg.22">Go with Echo and raw SQL on PostgreSQL 16 (no ORM), Redis for caching and rate limits, MinIO for photos; two databases, product and admin, with separate sign-in</span></dd></div>
-          <div><dt><span data-i18n="pg.23">Sign-in</span></dt><dd><span data-i18n="pg.24">Short-lived access tokens kept in memory, rotating refresh tokens in httpOnly cookies, two-factor codes for staff</span></dd></div>
-          <div><dt><span data-i18n="pg.25">Services</span></dt><dd><span data-i18n="pg.26">Eupago payments, Resend email, Web Push notifications, Prometheus metrics</span></dd></div>
-          <div><dt><span data-i18n="pg.27">Quality</span></dt><dd><span data-i18n="pg.28">About 90 Go test files, Vitest with property-based tests, a Playwright end-to-end suite, the whole stack in Docker Compose</span></dd></div>
+          <div><dt><span data-i18n="pg.18">Site</span></dt><dd><span data-i18n="pg.19">React 18, TypeScript, Vite, TanStack Query, shadcn/ui and Tailwind; its own i18n with a test that keeps the three languages in sync</span></dd></div>
+          <div><dt><span data-i18n="pg.20">Admin</span></dt><dd><span data-i18n="pg.21">React 19 and TypeScript with Recharts; every permission is enforced by the API, not the browser</span></dd></div>
+          <div><dt><span data-i18n="pg.22">API</span></dt><dd><span data-i18n="pg.23">Go with Echo and raw SQL on PostgreSQL 16 (no ORM), Redis for caching and rate limits, MinIO for photos; two databases, product and admin, with separate sign-in</span></dd></div>
+          <div><dt><span data-i18n="pg.24">Sign-in</span></dt><dd><span data-i18n="pg.25">Short-lived access tokens kept in memory, rotating refresh tokens in httpOnly cookies, two-factor codes for staff</span></dd></div>
+          <div><dt><span data-i18n="pg.26">Services</span></dt><dd><span data-i18n="pg.27">Eupago payments, Resend and SMTP email, Web Push notifications, Prometheus metrics</span></dd></div>
+          <div><dt><span data-i18n="pg.28">Privacy</span></dt><dd><span data-i18n="pg.29">Analytics (GA4, Cloudflare, Tag Manager) load only after the visitor accepts; marketing emails carry an opt-out page and are checked against Portugal&#x27;s official opt-out list for businesses before they go out</span></dd></div>
+          <div><dt><span data-i18n="pg.30">Quality</span></dt><dd><span data-i18n="pg.31">About 90 Go test files, Vitest with property-based tests, a Playwright end-to-end suite, the whole stack in Docker Compose</span></dd></div>
         </dl>
       </div>
     </section>
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.31">Beyond the code</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.34">Beyond the code</h2>
       <div class="proj-sec__body">
-        <p data-i18n="pg.30">A marketplace is half product, half getting the word out, so I built the tools around it too: a supplier map that finds rental companies from the business registry and Google Places (with a quota cap), an Instagram pipeline that renders HTML designs to images with Playwright (more than 50 posts and carousels so far), and a short launch film made in code.</p>
+        <p data-i18n="pg.33">A marketplace is half product, half getting the word out, so I built the tools around it too: a supplier map that finds rental companies from the business registry and Google Places (with a quota cap), an Instagram pipeline that renders HTML designs to images with Playwright (more than 50 posts and carousels so far), and a short launch film made in code.</p>
       </div>
     </section>
 
@@ -118,53 +120,53 @@
       <h2 id="gallery-title" data-i18n="proj.gallery" data-reveal>Screens</h2>
       <div class="shots">
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Search with filters by place, price and subcategory." data-i18n-attr="aria-label:pg.35">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Search with filters by place, price and subcategory." data-i18n-attr="aria-label:pg.38">
             <img src="../../assets/projects/ezluga/search.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.34">Search with filters by place, price and subcategory.</figcaption>
+          <figcaption data-i18n="pg.37">Search with filters by place, price and subcategory.</figcaption>
         </figure>
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: A listing: photos, the advertiser&#x27;s profile and Add to request list." data-i18n-attr="aria-label:pg.37">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: A listing: photos, the advertiser&#x27;s profile and Add to request list." data-i18n-attr="aria-label:pg.40">
             <img src="../../assets/projects/ezluga/listing.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.36">A listing: photos, the advertiser&#x27;s profile and Add to request list.</figcaption>
+          <figcaption data-i18n="pg.39">A listing: photos, the advertiser&#x27;s profile and Add to request list.</figcaption>
         </figure>
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Choosing the dates before sending a request." data-i18n-attr="aria-label:pg.39">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Choosing the dates before sending a request." data-i18n-attr="aria-label:pg.42">
             <img src="../../assets/projects/ezluga/request.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.38">Choosing the dates before sending a request.</figcaption>
+          <figcaption data-i18n="pg.41">Choosing the dates before sending a request.</figcaption>
         </figure>
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: EZLuga Facilita: describe what you can&#x27;t find and the team looks for it." data-i18n-attr="aria-label:pg.41">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: EZLuga Facilita: describe what you can&#x27;t find and the team looks for it." data-i18n-attr="aria-label:pg.44">
             <img src="../../assets/projects/ezluga/facilita.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.40">EZLuga Facilita: describe what you can&#x27;t find and the team looks for it.</figcaption>
+          <figcaption data-i18n="pg.43">EZLuga Facilita: describe what you can&#x27;t find and the team looks for it.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Listing wizard on a phone: choosing the category." data-i18n-attr="aria-label:pg.43">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Listing wizard on a phone: choosing the category." data-i18n-attr="aria-label:pg.46">
             <img src="../../assets/projects/ezluga/m-create.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.42">Listing wizard on a phone: choosing the category.</figcaption>
+          <figcaption data-i18n="pg.45">Listing wizard on a phone: choosing the category.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Adding photos, title and description." data-i18n-attr="aria-label:pg.45">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Adding photos, title and description." data-i18n-attr="aria-label:pg.48">
             <img src="../../assets/projects/ezluga/m-details.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.44">Adding photos, title and description.</figcaption>
+          <figcaption data-i18n="pg.47">Adding photos, title and description.</figcaption>
         </figure>
         <figure class="shot shot--phone" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The page for rental companies that join as partners." data-i18n-attr="aria-label:pg.47">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The page for rental companies that join as partners." data-i18n-attr="aria-label:pg.50">
             <img src="../../assets/projects/ezluga/m-partners.webp" width="600" height="1222" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.46">The page for rental companies that join as partners.</figcaption>
+          <figcaption data-i18n="pg.49">The page for rental companies that join as partners.</figcaption>
         </figure>
       </div>
     </section>
@@ -223,7 +225,7 @@
   </dialog>
 
   <script src="../../js/i18n.js"></script>
-  <script>window.I18N_PT_PAGE = {"meta.title": "EZLuga · Eduardo Alves", "meta.desc": "Um marketplace onde pessoas e empresas em Portugal alugam o equipamento que já têm, de um berbequim a uma mini escavadora. Cofundei-o com um amigo e construí o produto de ponta a ponta.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Cofundador e programador", "pg.3": "Equipa", "pg.4": "Dois cofundadores", "pg.5": "Estado", "pg.6": "No ar em Portugal", "pg.7": "Visitar ezluga.pt", "pg.8": "A maioria do equipamento é comprado para uma obra e depois fica parado durante meses. A EZLuga deixa os donos anunciá-lo e qualquer pessoa por perto encontrá-lo, compará-lo e pedi-lo, sem intermediários e sem comissões. As empresas de aluguer ganham perfil e visibilidade; os particulares ganham um rendimento extra com o que já têm.", "pg.9": "A ideia", "pg.10": "Site público em português, inglês e espanhol: pesquisa por distrito, categoria e preço, páginas de anúncio, favoritos, avaliações, denúncias e perfis verificados.", "pg.11": "Um assistente de criação de anúncios passo a passo, pensado para o telemóvel, que só pede para iniciar sessão no momento de publicar.", "pg.12": "Uma lista de pedido: juntas vários equipamentos, escolhes as datas e envias tudo de uma vez.", "pg.13": "EZLuga Facilita: quando a pesquisa não encontra nada, descreves o que precisas e a equipa procura por ti.", "pg.14": "Um painel de administração com três níveis de permissões: utilizadores, anúncios, denúncias, avaliações, receitas, promoções, um mapa de fornecedores e um registo de auditoria.", "pg.15": "EZLuga Ads, espaços pagos para marcas, e o ZÉ, um assistente de IA em testes que faz algumas perguntas, recomenda a máquina certa, pesquisa anúncios reais e prepara o pedido.", "pg.16": "O que construí", "pg.17": "Site", "pg.18": "React 18, TypeScript, Vite, TanStack Query, shadcn/ui e Tailwind; i18n próprio com um teste que mantém as três línguas alinhadas", "pg.19": "Admin", "pg.20": "React 19 e TypeScript com Recharts; todas as permissões são verificadas pela API, não pelo browser", "pg.21": "API", "pg.22": "Go com Echo e SQL puro sobre PostgreSQL 16 (sem ORM), Redis para cache e limites de pedidos, MinIO para fotografias; duas bases de dados, produto e administração, com autenticação separada", "pg.23": "Autenticação", "pg.24": "Tokens de acesso de curta duração guardados em memória, refresh tokens rotativos em cookies httpOnly, códigos de dois fatores para a equipa", "pg.25": "Serviços", "pg.26": "Pagamentos Eupago, email Resend, notificações Web Push, métricas Prometheus", "pg.27": "Qualidade", "pg.28": "Cerca de 90 ficheiros de testes em Go, Vitest com testes baseados em propriedades, uma suite end-to-end em Playwright, todo o sistema em Docker Compose", "pg.29": "Por dentro", "pg.30": "Um marketplace é metade produto, metade divulgação, por isso também construí as ferramentas à volta: um mapa de fornecedores que encontra empresas de aluguer a partir do registo comercial e do Google Places (com limite de quota), um processo para o Instagram que transforma desenhos em HTML em imagens com o Playwright (mais de 50 publicações e carrosséis até agora) e um pequeno filme de lançamento feito em código.", "pg.31": "Para lá do código", "pg.32": "Um marketplace onde pessoas e empresas em Portugal alugam o equipamento que já têm, de um berbequim a uma mini escavadora. Cofundei-o com um amigo e construí o produto de ponta a ponta.", "pg.33": "Página inicial da EZLuga: pesquisa, categorias de equipamento e EZLuga Ads", "pg.34": "Pesquisa com filtros por local, preço e subcategoria.", "pg.35": "Ampliar: Pesquisa com filtros por local, preço e subcategoria.", "pg.36": "Um anúncio: fotografias, perfil do anunciante e Adicionar ao pedido.", "pg.37": "Ampliar: Um anúncio: fotografias, perfil do anunciante e Adicionar ao pedido.", "pg.38": "Escolher as datas antes de enviar o pedido.", "pg.39": "Ampliar: Escolher as datas antes de enviar o pedido.", "pg.40": "EZLuga Facilita: descreves o que não encontras e a equipa procura por ti.", "pg.41": "Ampliar: EZLuga Facilita: descreves o que não encontras e a equipa procura por ti.", "pg.42": "Criar anúncio no telemóvel: escolher a categoria.", "pg.43": "Ampliar: Criar anúncio no telemóvel: escolher a categoria.", "pg.44": "Juntar fotografias, título e descrição.", "pg.45": "Ampliar: Juntar fotografias, título e descrição.", "pg.46": "A página para empresas de aluguer que se juntam como parceiras.", "pg.47": "Ampliar: A página para empresas de aluguer que se juntam como parceiras."};</script>
+  <script>window.I18N_PT_PAGE = {"meta.title": "EZLuga · Eduardo Alves", "meta.desc": "Um marketplace onde pessoas e empresas em Portugal alugam o equipamento que já têm, de um berbequim a uma mini escavadora. Cofundei-o com um amigo e construí o produto de ponta a ponta.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Cofundador e programador", "pg.3": "Equipa", "pg.4": "Dois cofundadores", "pg.5": "Estado", "pg.6": "No ar em Portugal", "pg.7": "Visitar ezluga.pt", "pg.8": "A maioria do equipamento é comprado para uma obra e depois fica parado durante meses. A EZLuga deixa os donos anunciá-lo e qualquer pessoa por perto encontrá-lo, compará-lo e pedi-lo, sem intermediários e sem comissões. As empresas de aluguer ganham perfil e visibilidade; os particulares ganham um rendimento extra com o que já têm.", "pg.9": "A ideia", "pg.10": "Site público em português, inglês e espanhol que também se instala no telemóvel como app: pesquisa por distrito, categoria e preço, ordenação pelos mais perto, páginas de anúncio, favoritos, avaliações, denúncias e perfis verificados.", "pg.11": "As empresas respondem aos pedidos na própria EZLuga: o email do pedido traz um link assinado que abre o pedido sem iniciar sessão, com respostas prontas e botões para ligar ou enviar email; quem tem sessão iniciada tem um quadro que acompanha cada pedido de por ler até alugado.", "pg.12": "Um assistente de criação de anúncios passo a passo, pensado para o telemóvel, que só pede para iniciar sessão no momento de publicar.", "pg.13": "Uma lista de pedido: juntas vários equipamentos, escolhes as datas e envias tudo de uma vez.", "pg.14": "EZLuga Facilita: quando a pesquisa não encontra nada, descreves o que precisas e a equipa procura por ti.", "pg.15": "Um painel de administração com três níveis de permissões: utilizadores, anúncios, denúncias, avaliações, receitas, promoções, um mapa de fornecedores e um registo de auditoria.", "pg.16": "EZLuga Ads, espaços pagos para marcas, e o ZÉ, um assistente de IA em testes que faz algumas perguntas, recomenda a máquina certa, pesquisa anúncios reais e prepara o pedido.", "pg.17": "O que construí", "pg.18": "Site", "pg.19": "React 18, TypeScript, Vite, TanStack Query, shadcn/ui e Tailwind; i18n próprio com um teste que mantém as três línguas alinhadas", "pg.20": "Admin", "pg.21": "React 19 e TypeScript com Recharts; todas as permissões são verificadas pela API, não pelo browser", "pg.22": "API", "pg.23": "Go com Echo e SQL puro sobre PostgreSQL 16 (sem ORM), Redis para cache e limites de pedidos, MinIO para fotografias; duas bases de dados, produto e administração, com autenticação separada", "pg.24": "Autenticação", "pg.25": "Tokens de acesso de curta duração guardados em memória, refresh tokens rotativos em cookies httpOnly, códigos de dois fatores para a equipa", "pg.26": "Serviços", "pg.27": "Pagamentos Eupago, email Resend e SMTP, notificações Web Push, métricas Prometheus", "pg.28": "Privacidade", "pg.29": "A análise de tráfego (GA4, Cloudflare, Tag Manager) só carrega depois de o visitante aceitar; os emails de marketing têm página para deixar de receber e são verificados contra a lista oficial de oposição das empresas antes de saírem", "pg.30": "Qualidade", "pg.31": "Cerca de 90 ficheiros de testes em Go, Vitest com testes baseados em propriedades, uma suite end-to-end em Playwright, todo o sistema em Docker Compose", "pg.32": "Por dentro", "pg.33": "Um marketplace é metade produto, metade divulgação, por isso também construí as ferramentas à volta: um mapa de fornecedores que encontra empresas de aluguer a partir do registo comercial e do Google Places (com limite de quota), um processo para o Instagram que transforma desenhos em HTML em imagens com o Playwright (mais de 50 publicações e carrosséis até agora) e um pequeno filme de lançamento feito em código.", "pg.34": "Para lá do código", "pg.35": "Um marketplace onde pessoas e empresas em Portugal alugam o equipamento que já têm, de um berbequim a uma mini escavadora. Cofundei-o com um amigo e construí o produto de ponta a ponta.", "pg.36": "Página inicial da EZLuga: pesquisa, categorias de equipamento e EZLuga Ads", "pg.37": "Pesquisa com filtros por local, preço e subcategoria.", "pg.38": "Ampliar: Pesquisa com filtros por local, preço e subcategoria.", "pg.39": "Um anúncio: fotografias, perfil do anunciante e Adicionar ao pedido.", "pg.40": "Ampliar: Um anúncio: fotografias, perfil do anunciante e Adicionar ao pedido.", "pg.41": "Escolher as datas antes de enviar o pedido.", "pg.42": "Ampliar: Escolher as datas antes de enviar o pedido.", "pg.43": "EZLuga Facilita: descreves o que não encontras e a equipa procura por ti.", "pg.44": "Ampliar: EZLuga Facilita: descreves o que não encontras e a equipa procura por ti.", "pg.45": "Criar anúncio no telemóvel: escolher a categoria.", "pg.46": "Ampliar: Criar anúncio no telemóvel: escolher a categoria.", "pg.47": "Juntar fotografias, título e descrição.", "pg.48": "Ampliar: Juntar fotografias, título e descrição.", "pg.49": "A página para empresas de aluguer que se juntam como parceiras.", "pg.50": "Ampliar: A página para empresas de aluguer que se juntam como parceiras."};</script>
   <script src="../../js/main.js"></script>
 </body>
 </html>

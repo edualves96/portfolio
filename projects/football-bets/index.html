@@ -59,12 +59,12 @@
     <header class="proj-hero wrap">
       <a class="proj-back" href="../../#lab"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.back">All work</span></a>
       <h1 class="hero__title proj__title">Football Bets</h1>
-      <p class="proj__lead" data-i18n="pg.26">A desktop app that lists today&#x27;s football games, has a Claude agent analyse the ones you pick and suggest three bets, then keeps score of whether its estimates actually beat the bookmakers&#x27;.</p>
+      <p class="proj__lead" data-i18n="pg.29">A desktop app that lists today&#x27;s football games, has a Claude agent analyse the ones you pick and suggest three bets, then keeps score of whether its estimates actually beat the bookmakers&#x27;.</p>
       <dl class="proj__facts">
         <div><dt><span data-i18n="pg.1">Role</span></dt><dd><span data-i18n="pg.2">Personal project, for fun with friends</span></dd></div>
-        <div><dt><span data-i18n="pg.3">Runs</span></dt><dd><span data-i18n="pg.4">Windows installer, no admin rights needed</span></dd></div>
+        <div><dt><span data-i18n="pg.3">Track record</span></dt><dd><span data-i18n="pg.4">1,473 decided suggestions measured</span></dd></div>
         <div><dt><span data-i18n="pg.5">Cost</span></dt><dd><span data-i18n="pg.6">About 0.2 cents per game analysed</span></dd></div>
-        <div class="proj__stack"><dt data-i18n="proj.stack">Stack</dt><dd><ul class="chips"><li>Electron</li><li>React</li><li>TypeScript</li><li>Claude Haiku</li><li>football-data.org</li><li>API-Football</li><li>Excel export</li></ul></dd></div>
+        <div class="proj__stack"><dt data-i18n="proj.stack">Stack</dt><dd><ul class="chips"><li>Electron</li><li>React</li><li>TypeScript</li><li>Claude Haiku</li><li>football-data.org</li><li>API-Football</li><li>The Odds API</li><li>Excel export</li></ul></dd></div>
       </dl>
       <div class="proj__actions">
         <a class="btn btn--ghost" href="#contact" data-i18n="proj.cta">Build something like this</a>
@@ -72,7 +72,7 @@
     </header>
 
     <figure class="proj-cover wrap" data-reveal>
-      <img src="../../assets/projects/football-bets/hero.webp" width="1180" height="900" decoding="async" fetchpriority="high" alt="Football Bets main screen: today&#x27;s games, the Mission and recent picks" data-i18n-attr="alt:pg.27">
+      <img src="../../assets/projects/football-bets/hero.webp" width="1180" height="900" decoding="async" fetchpriority="high" alt="Football Bets main screen: today&#x27;s games, the Mission and recent picks" data-i18n-attr="alt:pg.30">
     </figure>
 
     <section class="proj-sec wrap" data-reveal>
@@ -86,25 +86,32 @@
       </div>
     </section>
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.16">Keeping it honest</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.13">What the numbers said</h2>
       <div class="proj-sec__body">
-        <ul class="proj-list">
-          <li data-i18n="pg.11">Learn from results: per risk level, how often bets won against how often the analysis said they would.</li>
-          <li data-i18n="pg.12">Is the analysis better than the market? Brier scores for the analysis against the bookmakers&#x27; own chances with the margin removed.</li>
-          <li data-i18n="pg.13">Closing line value: compares the odd you took with the last odds before kick-off.</li>
-          <li data-i18n="pg.14">A Mission mode with a hard bankroll limit, a weekly report and an assistant chat on every screen.</li>
-        </ul>
-        <p class="proj-note" data-i18n="pg.15">Built for fun among friends. It can&#x27;t make the analysis know more about football; it only shows when it&#x27;s too sure of itself.</p>
+        <p data-i18n="pg.11">After 1,473 decided suggestions, the app&#x27;s own scoreboard was clear: the analysis&#x27;s chances were no better than the bookmakers&#x27; (a Brier score of 0.192 against their 0.191), and backing every suggestion lost about 6.7 cents per euro staked, most of it at odds above 3.00.</p>
+        <p data-i18n="pg.12">So the app changed. A bet is now suggested only when it has value: an odd of 3.00 or less, at or above its take-it-at price, and not below the bookmakers&#x27; own fair price. Many games now get no suggestion at all, which is the point. Whether that pays will take a few hundred more bets to tell.</p>
       </div>
     </section>
     <section class="proj-sec wrap" data-reveal>
-      <h2 class="proj-sec__title" data-i18n="pg.25">Under the hood</h2>
+      <h2 class="proj-sec__title" data-i18n="pg.19">Keeping it honest</h2>
+      <div class="proj-sec__body">
+        <ul class="proj-list">
+          <li data-i18n="pg.14">Learn from results: per risk level, how often bets won against how often the analysis said they would.</li>
+          <li data-i18n="pg.15">Is the analysis better than the market? Brier scores for the analysis against the bookmakers&#x27; own chances with the margin removed.</li>
+          <li data-i18n="pg.16">Closing line value: compares the odd you took with the last odds before kick-off.</li>
+          <li data-i18n="pg.17">A Mission mode with a hard bankroll limit, a Monday report on the week before, bets grouped across 13 competitions from the Champions League to the Taça de Portugal, and an assistant chat on every screen.</li>
+        </ul>
+        <p class="proj-note" data-i18n="pg.18">Built for fun among friends. It can&#x27;t make the analysis know more about football; it shows when it&#x27;s too sure of itself, and the numbers above are why it now suggests far fewer bets.</p>
+      </div>
+    </section>
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.28">Under the hood</h2>
       <div class="proj-sec__body">
         <dl class="spec proj-spec">
-          <div><dt><span data-i18n="pg.17">App</span></dt><dd><span data-i18n="pg.18">Electron, React and TypeScript with electron-vite; API keys stored encrypted with the operating system&#x27;s keychain</span></dd></div>
-          <div><dt><span data-i18n="pg.19">Limits</span></dt><dd><span data-i18n="pg.20">A rate limiter and a quota guard counted from each API&#x27;s response headers, with a reserve so the games list always loads; cache per data type, from 10 minutes for odds to 24 hours for head-to-head</span></dd></div>
-          <div><dt><span data-i18n="pg.21">Data</span></dt><dd><span data-i18n="pg.22">Picks exported to Excel, a daily backup, and the app keeps working in the tray to fetch results</span></dd></div>
-          <div><dt><span data-i18n="pg.23">Tests</span></dt><dd><span data-i18n="pg.24">Unit tests for merge logic, odds, risk, cache and quota; a self-test that runs one real analysis; a packaging check that no keys or data end up in the installer</span></dd></div>
+          <div><dt><span data-i18n="pg.20">App</span></dt><dd><span data-i18n="pg.21">Electron, React and TypeScript with electron-vite; API keys stored encrypted with the operating system&#x27;s keychain</span></dd></div>
+          <div><dt><span data-i18n="pg.22">Limits</span></dt><dd><span data-i18n="pg.23">A rate limiter and a quota guard counted from each API&#x27;s response headers, with a reserve so the games list always loads; cache per data type, from 10 minutes for odds to 24 hours for head-to-head</span></dd></div>
+          <div><dt><span data-i18n="pg.24">Data</span></dt><dd><span data-i18n="pg.25">Picks exported to Excel, a daily backup, and the app keeps working in the tray to fetch results</span></dd></div>
+          <div><dt><span data-i18n="pg.26">Tests</span></dt><dd><span data-i18n="pg.27">Unit tests for merge logic, odds, risk, cache and quota; a self-test that runs one real analysis; a packaging check that no keys or data end up in the installer</span></dd></div>
         </dl>
       </div>
     </section>
@@ -113,46 +120,46 @@
       <h2 id="gallery-title" data-i18n="proj.gallery" data-reveal>Screens</h2>
       <div class="shots">
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Suggested bets with price badges: green when the odd is at or above its value line." data-i18n-attr="aria-label:pg.29">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Suggested bets with price badges: green when the odd is at or above its value line." data-i18n-attr="aria-label:pg.32">
             <img src="../../assets/projects/football-bets/suggested.webp" width="1180" height="900" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.28">Suggested bets with price badges: green when the odd is at or above its value line.</figcaption>
+          <figcaption data-i18n="pg.31">Suggested bets with price badges: green when the odd is at or above its value line.</figcaption>
         </figure>
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Reliability: estimated chance against how often bets really won." data-i18n-attr="aria-label:pg.31">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Reliability: estimated chance against how often bets really won." data-i18n-attr="aria-label:pg.34">
             <img src="../../assets/projects/football-bets/reliability.webp" width="1180" height="900" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.30">Reliability: estimated chance against how often bets really won.</figcaption>
+          <figcaption data-i18n="pg.33">Reliability: estimated chance against how often bets really won.</figcaption>
         </figure>
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The assistant: ask for a pick and add it to the Mission." data-i18n-attr="aria-label:pg.33">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The assistant: ask for a pick and add it to the Mission." data-i18n-attr="aria-label:pg.36">
             <img src="../../assets/projects/football-bets/assistant.webp" width="1084" height="742" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.32">The assistant: ask for a pick and add it to the Mission.</figcaption>
+          <figcaption data-i18n="pg.35">The assistant: ask for a pick and add it to the Mission.</figcaption>
         </figure>
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Mission: the bankroll over time, in the light theme." data-i18n-attr="aria-label:pg.35">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Mission: the bankroll over time, in the light theme." data-i18n-attr="aria-label:pg.38">
             <img src="../../assets/projects/football-bets/mission.webp" width="980" height="800" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.34">Mission: the bankroll over time, in the light theme.</figcaption>
+          <figcaption data-i18n="pg.37">Mission: the bankroll over time, in the light theme.</figcaption>
         </figure>
         <figure class="shot shot--wide" data-reveal>
-          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: My bets: profit over time and closing line value." data-i18n-attr="aria-label:pg.37">
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: My bets: profit over time and closing line value." data-i18n-attr="aria-label:pg.40">
             <img src="../../assets/projects/football-bets/mybets.webp" width="1180" height="900" loading="lazy" decoding="async" alt="">
             <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
           </button>
-          <figcaption data-i18n="pg.36">My bets: profit over time and closing line value.</figcaption>
+          <figcaption data-i18n="pg.39">My bets: profit over time and closing line value.</figcaption>
         </figure>
       </div>
     </section>
 
     <nav class="proj-next wrap" aria-label="More projects" data-i18n-attr="aria-label:proj.more">
       <a class="proj-next__card" href="../hands-3d/"><span class="proj-next__dir"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.prev">Previous</span></span><span class="proj-next__name">Hands 3D</span></a>
-      <a class="proj-next__card proj-next__card--next" href="../homecontrol/"><span class="proj-next__dir"><span data-i18n="proj.next">Next</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span><span class="proj-next__name">HomeControl</span></a>
+      <a class="proj-next__card proj-next__card--next" href="../gatebreaker-3d/"><span class="proj-next__dir"><span data-i18n="proj.next">Next</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span><span class="proj-next__name">Gatebreaker 3D</span></a>
     </nav>
   </main>
 
@@ -204,7 +211,7 @@
   </dialog>
 
   <script src="../../js/i18n.js"></script>
-  <script>window.I18N_PT_PAGE = {"meta.title": "Football Bets · Eduardo Alves", "meta.desc": "Uma app de desktop que lista os jogos de futebol do dia, pede a um agente Claude que analise os que escolhes e sugira três apostas, e depois vai medindo se as estimativas batem mesmo as das casas de apostas.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Projeto pessoal, para diversão entre amigos", "pg.3": "Corre", "pg.4": "Instalador para Windows, sem permissões de administrador", "pg.5": "Custo", "pg.6": "Cerca de 0,2 cêntimos por jogo analisado", "pg.7": "Recolher: classificação, forma recente e confrontos diretos do football-data.org; previsão, estatísticas, lesões e odds da API-Football. Cada fonte tem cache e pode falhar sozinha.", "pg.8": "Analisar: uma chamada ao Claude Haiku devolve um JSON com forma fixa: resumo, fatores-chave, dados em falta, três apostas (risco baixo, médio e alto) e uma escolha de topo. O modelo refere as odds por referência, por isso não consegue inventar números.", "pg.9": "Avaliar: escreves a odd a que apostarias e a app calcula o risco e o valor a partir da probabilidade estimada e mostra a odd mínima que ainda compensa.", "pg.10": "Como funciona uma análise", "pg.11": "Aprender com os resultados: por nível de risco, quantas apostas ganharam face às que a análise previa.", "pg.12": "A análise é melhor do que o mercado? Brier scores da análise contra as probabilidades das casas de apostas sem margem.", "pg.13": "Closing line value: compara a odd que apanhaste com as últimas odds antes do jogo.", "pg.14": "Um modo Missão com limite fixo de banca, um relatório semanal e um assistente em conversa em todos os ecrãs.", "pg.15": "Feito para diversão entre amigos. Não faz a análise saber mais de futebol; só mostra quando está demasiado confiante.", "pg.16": "Sem ilusões", "pg.17": "App", "pg.18": "Electron, React e TypeScript com electron-vite; chaves de API guardadas encriptadas no cofre do sistema operativo", "pg.19": "Limites", "pg.20": "Um limitador de pedidos e um controlo de quota contado a partir dos cabeçalhos de cada API, com reserva para a lista de jogos carregar sempre; cache por tipo de dados, de 10 minutos para odds a 24 horas para confrontos diretos", "pg.21": "Dados", "pg.22": "Escolhas exportadas para Excel, uma cópia de segurança diária, e a app continua no tabuleiro do sistema a buscar resultados", "pg.23": "Testes", "pg.24": "Testes unitários para junção de dados, odds, risco, cache e quota; um autoteste que corre uma análise real; uma verificação de que nenhuma chave ou dado vai parar ao instalador", "pg.25": "Por dentro", "pg.26": "Uma app de desktop que lista os jogos de futebol do dia, pede a um agente Claude que analise os que escolhes e sugira três apostas, e depois vai medindo se as estimativas batem mesmo as das casas de apostas.", "pg.27": "Ecrã principal do Football Bets: jogos do dia, a Missão e as escolhas recentes", "pg.28": "Apostas sugeridas com selos de preço: verde quando a odd está na linha de valor ou acima.", "pg.29": "Ampliar: Apostas sugeridas com selos de preço: verde quando a odd está na linha de valor ou acima.", "pg.30": "Fiabilidade: probabilidade estimada face às vezes que as apostas ganharam mesmo.", "pg.31": "Ampliar: Fiabilidade: probabilidade estimada face às vezes que as apostas ganharam mesmo.", "pg.32": "O assistente: pede uma escolha e junta-a à Missão.", "pg.33": "Ampliar: O assistente: pede uma escolha e junta-a à Missão.", "pg.34": "Missão: a banca ao longo do tempo, no tema claro.", "pg.35": "Ampliar: Missão: a banca ao longo do tempo, no tema claro.", "pg.36": "As minhas apostas: lucro ao longo do tempo e closing line value.", "pg.37": "Ampliar: As minhas apostas: lucro ao longo do tempo e closing line value."};</script>
+  <script>window.I18N_PT_PAGE = {"meta.title": "Football Bets · Eduardo Alves", "meta.desc": "Uma app de desktop que lista os jogos de futebol do dia, pede a um agente Claude que analise os que escolhes e sugira três apostas, e depois vai medindo se as estimativas batem mesmo as das casas de apostas.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Projeto pessoal, para diversão entre amigos", "pg.3": "Histórico", "pg.4": "1473 sugestões decididas medidas", "pg.5": "Custo", "pg.6": "Cerca de 0,2 cêntimos por jogo analisado", "pg.7": "Recolher: classificação, forma recente e confrontos diretos do football-data.org; previsão, estatísticas, lesões e odds da API-Football. Cada fonte tem cache e pode falhar sozinha.", "pg.8": "Analisar: uma chamada ao Claude Haiku devolve um JSON com forma fixa: resumo, fatores-chave, dados em falta, três apostas (risco baixo, médio e alto) e uma escolha de topo. O modelo refere as odds por referência, por isso não consegue inventar números.", "pg.9": "Avaliar: escreves a odd a que apostarias e a app calcula o risco e o valor a partir da probabilidade estimada e mostra a odd mínima que ainda compensa.", "pg.10": "Como funciona uma análise", "pg.11": "Depois de 1473 sugestões decididas, o próprio marcador da app foi claro: as probabilidades da análise não eram melhores do que as das casas de apostas (Brier score de 0,192 contra 0,191), e apostar em todas as sugestões perdia cerca de 6,7 cêntimos por cada euro, sobretudo em odds acima de 3,00.", "pg.12": "Por isso a app mudou. Uma aposta só é sugerida quando tem valor: odd até 3,00, igual ou acima do preço mínimo e não abaixo do preço justo das próprias casas de apostas. Muitos jogos ficam agora sem sugestão, e é essa a ideia. Se compensa, só umas centenas de apostas o dirão.", "pg.13": "O que os números disseram", "pg.14": "Aprender com os resultados: por nível de risco, quantas apostas ganharam face às que a análise previa.", "pg.15": "A análise é melhor do que o mercado? Brier scores da análise contra as probabilidades das casas de apostas sem margem.", "pg.16": "Closing line value: compara a odd que apanhaste com as últimas odds antes do jogo.", "pg.17": "Um modo Missão com limite fixo de banca, um relatório à segunda-feira sobre a semana anterior, apostas agrupadas por 13 competições, da Liga dos Campeões à Taça de Portugal, e um assistente em conversa em todos os ecrãs.", "pg.18": "Feito para diversão entre amigos. Não faz a análise saber mais de futebol; mostra quando está demasiado confiante, e os números acima são a razão de agora sugerir muito menos apostas.", "pg.19": "Sem ilusões", "pg.20": "App", "pg.21": "Electron, React e TypeScript com electron-vite; chaves de API guardadas encriptadas no cofre do sistema operativo", "pg.22": "Limites", "pg.23": "Um limitador de pedidos e um controlo de quota contado a partir dos cabeçalhos de cada API, com reserva para a lista de jogos carregar sempre; cache por tipo de dados, de 10 minutos para odds a 24 horas para confrontos diretos", "pg.24": "Dados", "pg.25": "Escolhas exportadas para Excel, uma cópia de segurança diária, e a app continua no tabuleiro do sistema a buscar resultados", "pg.26": "Testes", "pg.27": "Testes unitários para junção de dados, odds, risco, cache e quota; um autoteste que corre uma análise real; uma verificação de que nenhuma chave ou dado vai parar ao instalador", "pg.28": "Por dentro", "pg.29": "Uma app de desktop que lista os jogos de futebol do dia, pede a um agente Claude que analise os que escolhes e sugira três apostas, e depois vai medindo se as estimativas batem mesmo as das casas de apostas.", "pg.30": "Ecrã principal do Football Bets: jogos do dia, a Missão e as escolhas recentes", "pg.31": "Apostas sugeridas com selos de preço: verde quando a odd está na linha de valor ou acima.", "pg.32": "Ampliar: Apostas sugeridas com selos de preço: verde quando a odd está na linha de valor ou acima.", "pg.33": "Fiabilidade: probabilidade estimada face às vezes que as apostas ganharam mesmo.", "pg.34": "Ampliar: Fiabilidade: probabilidade estimada face às vezes que as apostas ganharam mesmo.", "pg.35": "O assistente: pede uma escolha e junta-a à Missão.", "pg.36": "Ampliar: O assistente: pede uma escolha e junta-a à Missão.", "pg.37": "Missão: a banca ao longo do tempo, no tema claro.", "pg.38": "Ampliar: Missão: a banca ao longo do tempo, no tema claro.", "pg.39": "As minhas apostas: lucro ao longo do tempo e closing line value.", "pg.40": "Ampliar: As minhas apostas: lucro ao longo do tempo e closing line value."};</script>
   <script src="../../js/main.js"></script>
 </body>
 </html>

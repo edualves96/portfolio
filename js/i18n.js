@@ -28,7 +28,7 @@ window.I18N_PT = {
   "demoData": "Dados de demonstração",
 
   "ez.role": "Cofundador e programador",
-  "ez.desc": "Marketplace de aluguer de equipamentos em Portugal: site público em três línguas, painel de administração com permissões por perfil e uma API em Go por trás de ambos.",
+  "ez.desc": "Marketplace de aluguer de equipamentos em Portugal: site público em três línguas que se instala como app, painel de administração com permissões por perfil e uma API em Go por trás de ambos. As empresas já respondem aos pedidos no próprio site.",
   "ez.fact": "O ZÉ, o assistente de IA, custa cerca de 0,03–0,05 $ por conversa e não guarda o texto das mensagens.",
   "ez.chat1": "Preciso de nivelar um quintal com uns 200 m².",
   "ez.chat2": "Uma mini escavadora faz isso num dia. Encontrei três perto de Leiria. Queres que prepare o pedido?",
@@ -36,8 +36,8 @@ window.I18N_PT = {
   "ez.chatLabel": "Conversa de demonstração com o assistente ZÉ",
 
   "upcc.role": "Para a Unidade Local de Proteção Civil de Caranguejeira",
-  "upcc.desc": "App web instalável para uma freguesia: avisos meteorológicos, plano de preparação familiar, guias do que fazer e incêndios ativos em tempo real. A unidade edita o conteúdo sem mexer em código.",
-  "upcc.alt": "Ecrã inicial do upcc.pt num telemóvel: sem avisos, família 60% preparada",
+  "upcc.desc": "App web instalável para uma freguesia: o risco e a previsão do dia, incêndios em tempo real, guias do que fazer, alertas no telemóvel, relatos dos moradores e um assistente de IA com quem se pode falar. A unidade edita o conteúdo sem mexer em código.",
+  "upcc.alt": "Ecrã inicial do upcc.pt num telemóvel, a vermelho por um incêndio ativo a 7,7 km",
 
   "fyc.role": "Feito a solo",
   "fyc.desc": "Plataforma de recrutamento desportivo que liga jogadores, treinadores, clubes e olheiros: oportunidades, candidaturas com chat, ranks, perfis verificados e loja com Stripe, em inglês e português.",
@@ -47,7 +47,7 @@ window.I18N_PT = {
   "lab.sub": "Experiências que resolvem problemas meus, empacotadas para amigos e família também usarem.",
   "hands.desc": "Monta uma mesa LACK do IKEA com as mãos à frente da webcam, desmonta-a em holograma ou desenha no ar.",
   "hands.alt": "Hands 3D: uma mesa desmontada em holograma azul, com duas mãos detetadas a afastar as peças",
-  "bets.desc": "App de desktop que lista os jogos do dia, pede a um agente Claude que analise um e sugira três apostas, e depois verifica se as suas estimativas batem as das casas de apostas.",
+  "bets.desc": "App de desktop que lista os jogos do dia, pede a um agente Claude que analise um e sugira apostas, e depois verifica se as suas estimativas batem as das casas de apostas. Ao fim de 1473 apostas não batiam, por isso agora só sugere apostas com valor.",
   "bets.caption": "Calibração da análise, a partir de resultados reais",
   "bets.risk": "Risco",
   "bets.hit": "Acerto",
@@ -72,6 +72,11 @@ window.I18N_PT = {
   "drive.v2": "«Posso avançar?»",
   "drive.v3": "«Sim.»",
   "drive.label": "Conversa de voz de demonstração",
+  "gate.role": "Novo · um jogo para telemóvel",
+  "gate.desc": "Um runner roguelike de uma faixa feito em Godot: dispara contra portões para lhes subir o número, vence o boss e depois constrói uma aldeia que vai da Idade da Pedra à pólvora, com tempos de construção, passe de temporada e missões diárias.",
+  "gate.alt1": "Ecrã inicial do Gatebreaker",
+  "gate.alt2": "Uma corrida com dois portões à frente",
+  "gate.alt3": "O boss no fim de uma fase",
 
   "job.title": "De dia: software para o chão de fábrica",
   "job.role": "Programador",

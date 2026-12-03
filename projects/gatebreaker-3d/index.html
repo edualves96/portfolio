@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gatebreaker 3D · Eduardo Alves</title>
+  <meta name="description" content="A one-lane roguelike runner for phones, made in Godot: slide, shoot gates to raise their numbers, run through the side you want and beat the boss, then spend what you earned building a village that moves through the ages.">
+  <meta name="theme-color" content="#0a0b09">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Gatebreaker 3D · Eduardo Alves">
+  <meta property="og:description" content="A one-lane roguelike runner for phones, made in Godot: slide, shoot gates to raise their numbers, run through the side you want and beat the boss, then spend what you earned building a village that moves through the ages.">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Schibsted+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/project.css">
+</head>
+<body class="is-project">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="brand" href="../../" aria-label="Eduardo Alves, home" data-i18n-attr="aria-label:a.home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8.5 9.5h7M8.5 16h6M8.5 22.5h7M8.5 9.5v13" stroke="#0a0b09" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M18 22.5l4.25-13 4.25 13M19.6 17.6h5.3" stroke="#0a0b09" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        <span class="brand__name">Eduardo Alves</span>
+      </a>
+      <nav class="nav__links" aria-label="Sections" data-i18n-attr="aria-label:a.sections">
+        <span class="nav__pill" aria-hidden="true"></span>
+        <a href="../../#products" data-i18n="nav.products">Products</a>
+        <a href="../../#lab" data-i18n="nav.lab">Lab</a>
+        <a href="../../#job" data-i18n="nav.job">Day job</a>
+        <a href="../../#ai" data-i18n="nav.ai">AI</a>
+        <a href="../../#about" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="nav__end">
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:a.lang">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <a class="btn btn--lime btn--sm nav__cta" href="#contact" data-i18n="nav.cta">Let's talk</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="sr" data-i18n="nav.menu">Menu</span>
+          <span class="menu-btn__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <a href="../../#products" data-i18n="nav.products">Products</a>
+      <a href="../../#lab" data-i18n="nav.lab">Lab</a>
+      <a href="../../#job" data-i18n="nav.job">Day job</a>
+      <a href="../../#ai" data-i18n="nav.ai">AI</a>
+      <a href="../../#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.cta">Let's talk</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="proj-hero wrap">
+      <a class="proj-back" href="../../#lab"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.back">All work</span></a>
+      <h1 class="hero__title proj__title">Gatebreaker 3D</h1>
+      <p class="proj__lead" data-i18n="pg.44">A one-lane roguelike runner for phones, made in Godot: slide, shoot gates to raise their numbers, run through the side you want and beat the boss, then spend what you earned building a village that moves through the ages.</p>
+      <dl class="proj__facts">
+        <div><dt><span data-i18n="pg.1">Role</span></dt><dd><span data-i18n="pg.2">Personal project: game design, code and economy</span></dd></div>
+        <div><dt><span data-i18n="pg.3">Engine</span></dt><dd><span data-i18n="pg.4">Godot 4.7, portrait, Android</span></dd></div>
+        <div><dt><span data-i18n="pg.5">Status</span></dt><dd><span data-i18n="pg.6">Playable prototype with a signed Android build</span></dd></div>
+        <div class="proj__stack"><dt data-i18n="proj.stack">Stack</dt><dd><ul class="chips"><li>Godot 4.7</li><li>GDScript</li><li>3D</li><li>Android</li></ul></dd></div>
+      </dl>
+      <div class="proj__actions">
+        <a class="btn btn--ghost" href="#contact" data-i18n="proj.cta">Build something like this</a>
+      </div>
+    </header>
+
+    <figure class="proj-cover proj-cover--phones wrap" data-reveal>
+      <img class="proj-cover__phone" src="../../assets/projects/gatebreaker-3d/title.webp" width="450" height="800" decoding="async" alt="Gatebreaker title screen with the rules in four lines" data-i18n-attr="alt:pg.45">
+      <img class="proj-cover__phone" src="../../assets/projects/gatebreaker-3d/gameplay.webp" width="450" height="800" decoding="async" alt="A run: two gates ahead, one with a number to raise" data-i18n-attr="alt:pg.46">
+      <img class="proj-cover__phone" src="../../assets/projects/gatebreaker-3d/boss.webp" width="450" height="800" decoding="async" alt="The boss at the end of a stage" data-i18n-attr="alt:pg.47">
+    </figure>
+
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.11">The run</h2>
+      <div class="proj-sec__body">
+        <ul class="proj-list">
+          <li data-i18n="pg.7">Drag left or right anywhere on the screen; your hero shoots on their own.</li>
+          <li data-i18n="pg.8">Shoot a gate to raise its number, then run through the side you want.</li>
+          <li data-i18n="pg.9">Grab weapons and pick powers along the way; some powers combine into combos.</li>
+          <li data-i18n="pg.10">Beat the boss at the end of each stage. New enemy types change the plan: shield bearers that shrug off plain shots, chargers, healers and splitters.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.31">The village and the ages</h2>
+      <div class="proj-sec__body">
+        <p data-i18n="pg.12">Defeated enemies and animals drop food, wood, stone and gold, which you keep when the run ends and spend on buildings. Build enough and the Town Center takes the village into the next age, with new weapons, tougher enemies and a new boss.</p>
+        <div class="proj-table"><table>
+          <thead><tr><th scope="col"><span data-i18n="pg.13">Age</span></th><th scope="col"><span data-i18n="pg.14">Weapons</span></th><th scope="col"><span data-i18n="pg.15">Boss</span></th></tr></thead>
+          <tbody>
+          <tr><th scope="row"><span data-i18n="pg.16">Stone</span></th><td><span data-i18n="pg.17">Stones, spear, throwing axe, bow</span></td><td><span data-i18n="pg.18">Mammoth</span></td></tr>
+          <tr><th scope="row"><span data-i18n="pg.19">Bronze</span></th><td><span data-i18n="pg.20">Sling, javelin, bronze axe, composite bow</span></td><td><span data-i18n="pg.21">Bronze Champion</span></td></tr>
+          <tr><th scope="row"><span data-i18n="pg.22">Iron</span></th><td><span data-i18n="pg.23">Throwing knives, iron javelin, iron axe, crossbow</span></td><td><span data-i18n="pg.24">Iron Warlord</span></td></tr>
+          <tr><th scope="row"><span data-i18n="pg.25">Medieval</span></th><td><span data-i18n="pg.26">Steel knives, fire pots, battle axe, longbow</span></td><td><span data-i18n="pg.27">Black Knight</span></td></tr>
+          <tr><th scope="row"><span data-i18n="pg.28">Gunpowder</span></th><td><span data-i18n="pg.29">Flintlock pistol, musket, blunderbuss, hand mortar</span></td><td><span data-i18n="pg.30">Cannon General</span></td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.36">Built to come back to</h2>
+      <div class="proj-sec__body">
+        <ul class="proj-list">
+          <li data-i18n="pg.32">Building and age timers keep running while the game is closed, with one builder, so there&#x27;s always a next thing to finish.</li>
+          <li data-i18n="pg.33">A 28-day season pass with free and premium rewards, three daily quests and a 7-day login calendar.</li>
+          <li data-i18n="pg.34">&#x27;Close calls&#x27; on the run-over screen: how much health the boss had left, what&#x27;s missing for the next upgrade, how far you were from your best.</li>
+          <li data-i18n="pg.35">Optional rewarded ads (a revive, double the haul, free chests), capped at 15 a day. For now they&#x27;re a stand-in screen, and purchases are test-only, until a real ad network and Google Play billing are connected.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.43">Under the hood</h2>
+      <div class="proj-sec__body">
+        <dl class="spec proj-spec">
+          <div><dt><span data-i18n="pg.37">Engine</span></dt><dd><span data-i18n="pg.38">Godot 4.7 with GDScript, laid out for phones held upright</span></dd></div>
+          <div><dt><span data-i18n="pg.39">Tuning</span></dt><dd><span data-i18n="pg.40">Every number, from building costs and timers to drops and season rewards, lives in one data file, so balancing never touches game code</span></dd></div>
+          <div><dt><span data-i18n="pg.41">Build</span></dt><dd><span data-i18n="pg.42">A signed Android APK, plus the store icon, feature graphic and listing text ready</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="proj-gallery wrap" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" data-i18n="proj.gallery" data-reveal>Screens</h2>
+      <div class="shots">
+        <figure class="shot shot--wide" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The village: tap a building to upgrade it; the Town Center advances the age." data-i18n-attr="aria-label:pg.49">
+            <img src="../../assets/projects/gatebreaker-3d/village.webp" width="1600" height="700" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.48">The village: tap a building to upgrade it; the Town Center advances the age.</figcaption>
+        </figure>
+        <figure class="shot shot--wide" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The first ten minutes, from the first run to the first building." data-i18n-attr="aria-label:pg.51">
+            <img src="../../assets/projects/gatebreaker-3d/first-run.webp" width="1600" height="700" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.50">The first ten minutes, from the first run to the first building.</figcaption>
+        </figure>
+        <figure class="shot shot--wide" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Ages, a run and the Season of the Sun pass." data-i18n-attr="aria-label:pg.53">
+            <img src="../../assets/projects/gatebreaker-3d/season.webp" width="1600" height="700" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.52">Ages, a run and the Season of the Sun pass.</figcaption>
+        </figure>
+        <figure class="shot shot--wide" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The Iron Age village and the hero&#x27;s outfits." data-i18n-attr="aria-label:pg.55">
+            <img src="../../assets/projects/gatebreaker-3d/outfits.webp" width="1370" height="1140" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.54">The Iron Age village and the hero&#x27;s outfits.</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Enemies closing in on the lane." data-i18n-attr="aria-label:pg.57">
+            <img src="../../assets/projects/gatebreaker-3d/enemies.webp" width="450" height="800" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.56">Enemies closing in on the lane.</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Choosing a gate, with the hint on screen." data-i18n-attr="aria-label:pg.59">
+            <img src="../../assets/projects/gatebreaker-3d/railgun.webp" width="450" height="800" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.58">Choosing a gate, with the hint on screen.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <nav class="proj-next wrap" aria-label="More projects" data-i18n-attr="aria-label:proj.more">
+      <a class="proj-next__card" href="../football-bets/"><span class="proj-next__dir"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.prev">Previous</span></span><span class="proj-next__name">Football Bets</span></a>
+      <a class="proj-next__card proj-next__card--next" href="../homecontrol/"><span class="proj-next__dir"><span data-i18n="proj.next">Next</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span><span class="proj-next__name">HomeControl</span></a>
+    </nav>
+  </main>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact__inner">
+      <h2 id="contact-title" data-i18n="contact.title">Have a product in mind?</h2>
+      <p class="contact__sub" data-i18n="contact.sub">Tell me what you want to build. I'll come back with questions, a plan and an honest estimate.</p>
+      <div class="contact__actions">
+        <a class="btn btn--ink" id="mail-link" href="#contact" data-u="eduardo1996alves" data-d="gmail.com">
+          <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="M2.5 4.5L8 9l5.5-4.5"/></svg>
+          <span data-i18n="contact.email">Send an email</span>
+        </a>
+        <button class="copy" type="button" id="copy-mail" aria-live="polite">
+          <span class="copy__addr">eduardo1996alves [at] gmail.com</span>
+          <span class="copy__state">
+            <svg class="i copy__icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h7"/></svg>
+            <svg class="i copy__done" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>
+            <span class="copy__label" data-i18n="contact.copy">Copy</span>
+          </span>
+        </button>
+      </div>
+      <ul class="contact__links">
+        <li><a href="https://www.linkedin.com/in/eduardo-alves-308007253/" target="_blank" rel="noopener">LinkedIn<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></li>
+        <li><a href="../../assets/cv/Eduardo-Alves-CV-EN.pdf" download data-i18n-attr="href:cv.href"><span data-i18n="cv.short">CV (PDF)</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10"/></svg></a></li>
+        <li><a href="https://github.com/edualves96" target="_blank" rel="noopener">GitHub<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© 2026 Eduardo Alves</p>
+      <p>Leiria, Portugal&nbsp;· <time id="clock">--:--</time></p>
+      <p data-i18n="footer.built">Hand-built with HTML, CSS and JavaScript.</p>
+      <a href="#top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Screenshot" data-i18n-attr="aria-label:proj.lightbox">
+    <figure class="lightbox__fig">
+      <figcaption class="lightbox__cap"></figcaption>
+    </figure>
+    <div class="lightbox__bar">
+      <span class="lightbox__count"></span>
+      <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous screenshot" data-i18n-attr="aria-label:proj.lbPrev"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg></button>
+      <button class="lightbox__btn lightbox__next" type="button" aria-label="Next screenshot" data-i18n-attr="aria-label:proj.lbNext"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+      <button class="lightbox__btn lightbox__close" type="button" aria-label="Close" data-i18n-attr="aria-label:proj.lbClose"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+    </div>
+  </dialog>
+
+  <script src="../../js/i18n.js"></script>
+  <script>window.I18N_PT_PAGE = {"meta.title": "Gatebreaker 3D · Eduardo Alves", "meta.desc": "Um runner roguelike de uma faixa para telemóvel, feito em Godot: desliza, dispara contra portões para lhes subir o número, passa pelo lado que quiseres e vence o boss, depois gasta o que ganhaste a construir uma aldeia que avança pelas eras.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Projeto pessoal: design do jogo, código e economia", "pg.3": "Motor", "pg.4": "Godot 4.7, vertical, Android", "pg.5": "Estado", "pg.6": "Protótipo jogável com build Android assinada", "pg.7": "Arrasta para a esquerda ou para a direita em qualquer sítio do ecrã; o herói dispara sozinho.", "pg.8": "Dispara contra um portão para lhe subir o número e passa pelo lado que quiseres.", "pg.9": "Apanha armas e escolhe poderes pelo caminho; alguns poderes combinam-se em combos.", "pg.10": "Vence o boss no fim de cada fase. Novos tipos de inimigos mudam a estratégia: escudeiros que aguentam tiros simples, investidores, curandeiros e inimigos que se dividem.", "pg.11": "A corrida", "pg.12": "Os inimigos e animais derrotados deixam comida, madeira, pedra e ouro, que guardas no fim da corrida e gastas em edifícios. Constrói o suficiente e o Centro da Vila leva a aldeia para a era seguinte, com armas novas, inimigos mais duros e um novo boss.", "pg.13": "Era", "pg.14": "Armas", "pg.15": "Boss", "pg.16": "Pedra", "pg.17": "Pedras, lança, machado de arremesso, arco", "pg.18": "Mamute", "pg.19": "Bronze", "pg.20": "Funda, dardo, machado de bronze, arco composto", "pg.21": "Campeão de Bronze", "pg.22": "Ferro", "pg.23": "Facas de arremesso, dardo de ferro, machado de ferro, besta", "pg.24": "Senhor da Guerra de Ferro", "pg.25": "Medieval", "pg.26": "Facas de aço, potes de fogo, machado de batalha, arco longo", "pg.27": "Cavaleiro Negro", "pg.28": "Pólvora", "pg.29": "Pistola de pederneira, mosquete, bacamarte, morteiro de mão", "pg.30": "General dos Canhões", "pg.31": "A aldeia e as eras", "pg.32": "Os tempos de construção e de mudança de era continuam a contar com o jogo fechado, com um só construtor, por isso há sempre algo a terminar.", "pg.33": "Um passe de temporada de 28 dias com recompensas gratuitas e premium, três missões diárias e um calendário de 7 dias de entradas.", "pg.34": "«Por um triz» no ecrã de fim de corrida: quanta vida restava ao boss, o que falta para a próxima melhoria e quão perto ficaste do teu recorde.", "pg.35": "Anúncios opcionais com recompensa (reviver, duplicar o saque, baús grátis), no máximo 15 por dia. Por agora são um ecrã de substituição, e as compras são só de teste, até ligar uma rede de anúncios real e a faturação do Google Play.", "pg.36": "Feito para voltar", "pg.37": "Motor", "pg.38": "Godot 4.7 com GDScript, pensado para o telemóvel na vertical", "pg.39": "Afinação", "pg.40": "Todos os números, dos custos e tempos de construção às recompensas da temporada, estão num único ficheiro de dados, por isso afinar nunca mexe no código do jogo", "pg.41": "Build", "pg.42": "Um APK Android assinado, com o ícone, a imagem de destaque e o texto da loja prontos", "pg.43": "Por dentro", "pg.44": "Um runner roguelike de uma faixa para telemóvel, feito em Godot: desliza, dispara contra portões para lhes subir o número, passa pelo lado que quiseres e vence o boss, depois gasta o que ganhaste a construir uma aldeia que avança pelas eras.", "pg.45": "Ecrã inicial do Gatebreaker com as regras em quatro linhas", "pg.46": "Uma corrida: dois portões à frente, um com número para subir", "pg.47": "O boss no fim de uma fase", "pg.48": "A aldeia: toca num edifício para o melhorar; o Centro da Vila faz avançar a era.", "pg.49": "Ampliar: A aldeia: toca num edifício para o melhorar; o Centro da Vila faz avançar a era.", "pg.50": "Os primeiros dez minutos, da primeira corrida ao primeiro edifício.", "pg.51": "Ampliar: Os primeiros dez minutos, da primeira corrida ao primeiro edifício.", "pg.52": "Eras, uma corrida e o passe Temporada do Sol.", "pg.53": "Ampliar: Eras, uma corrida e o passe Temporada do Sol.", "pg.54": "A aldeia na Idade do Ferro e as roupas do herói.", "pg.55": "Ampliar: A aldeia na Idade do Ferro e as roupas do herói.", "pg.56": "Inimigos a aproximar-se na faixa.", "pg.57": "Ampliar: Inimigos a aproximar-se na faixa.", "pg.58": "Escolher um portão, com a dica no ecrã.", "pg.59": "Ampliar: Escolher um portão, com a dica no ecrã."};</script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

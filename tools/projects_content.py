@@ -8,7 +8,7 @@ Body blocks: ("p", pair) | ("ul", [pair, ...]) | ("specs", [(pair_label, pair_va
 Gallery items: {"src", "w", "h", "kind": "wide" | "phone", "cap": pair}
 """
 
-ORDER = ["ezluga", "upcc", "findyourclub", "hands-3d", "football-bets", "homecontrol", "hand-gestures", "drive-helper"]
+ORDER = ["ezluga", "upcc", "findyourclub", "hands-3d", "football-bets", "gatebreaker-3d", "homecontrol", "hand-gestures", "drive-helper"]
 
 PROJECTS = {
     # ------------------------------------------------------------------ EZLuga
@@ -36,8 +36,10 @@ PROJECTS = {
             ]),
             (("What I built", "O que construí"), [
                 ("ul", [
-                    ("Public site in Portuguese, English and Spanish: search by district, category and price, listing pages, favourites, reviews, reports and verified profiles.",
-                     "Site público em português, inglês e espanhol: pesquisa por distrito, categoria e preço, páginas de anúncio, favoritos, avaliações, denúncias e perfis verificados."),
+                    ("Public site in Portuguese, English and Spanish that also installs on the phone as an app: search by district, category and price, sort by nearest, listing pages, favourites, reviews, reports and verified profiles.",
+                     "Site público em português, inglês e espanhol que também se instala no telemóvel como app: pesquisa por distrito, categoria e preço, ordenação pelos mais perto, páginas de anúncio, favoritos, avaliações, denúncias e perfis verificados."),
+                    ("Companies answer requests on EZLuga itself: the request email carries a signed link that opens the request without signing in, with ready-made replies and call and email buttons; signed-in owners get a board that tracks each request from unread to rented.",
+                     "As empresas respondem aos pedidos na própria EZLuga: o email do pedido traz um link assinado que abre o pedido sem iniciar sessão, com respostas prontas e botões para ligar ou enviar email; quem tem sessão iniciada tem um quadro que acompanha cada pedido de por ler até alugado."),
                     ("A step-by-step listing wizard that works on a phone and only asks you to sign in when you publish.",
                      "Um assistente de criação de anúncios passo a passo, pensado para o telemóvel, que só pede para iniciar sessão no momento de publicar."),
                     ("A request list: add several items, choose the dates and send everything in one go.",
@@ -56,7 +58,8 @@ PROJECTS = {
                     (("Admin", "Admin"), ("React 19 and TypeScript with Recharts; every permission is enforced by the API, not the browser", "React 19 e TypeScript com Recharts; todas as permissões são verificadas pela API, não pelo browser")),
                     (("API", "API"), ("Go with Echo and raw SQL on PostgreSQL 16 (no ORM), Redis for caching and rate limits, MinIO for photos; two databases, product and admin, with separate sign-in", "Go com Echo e SQL puro sobre PostgreSQL 16 (sem ORM), Redis para cache e limites de pedidos, MinIO para fotografias; duas bases de dados, produto e administração, com autenticação separada")),
                     (("Sign-in", "Autenticação"), ("Short-lived access tokens kept in memory, rotating refresh tokens in httpOnly cookies, two-factor codes for staff", "Tokens de acesso de curta duração guardados em memória, refresh tokens rotativos em cookies httpOnly, códigos de dois fatores para a equipa")),
-                    (("Services", "Serviços"), ("Eupago payments, Resend email, Web Push notifications, Prometheus metrics", "Pagamentos Eupago, email Resend, notificações Web Push, métricas Prometheus")),
+                    (("Services", "Serviços"), ("Eupago payments, Resend and SMTP email, Web Push notifications, Prometheus metrics", "Pagamentos Eupago, email Resend e SMTP, notificações Web Push, métricas Prometheus")),
+                    (("Privacy", "Privacidade"), ("Analytics (GA4, Cloudflare, Tag Manager) load only after the visitor accepts; marketing emails carry an opt-out page and are checked against Portugal's official opt-out list for businesses before they go out", "A análise de tráfego (GA4, Cloudflare, Tag Manager) só carrega depois de o visitante aceitar; os emails de marketing têm página para deixar de receber e são verificados contra a lista oficial de oposição das empresas antes de saírem")),
                     (("Quality", "Qualidade"), ("About 90 Go test files, Vitest with property-based tests, a Playwright end-to-end suite, the whole stack in Docker Compose", "Cerca de 90 ficheiros de testes em Go, Vitest com testes baseados em propriedades, uma suite end-to-end em Playwright, todo o sistema em Docker Compose")),
                 ]),
             ]),
@@ -84,19 +87,19 @@ PROJECTS = {
         "section": "products",
         "live": ("https://upcc.pt", ("Visit upcc.pt", "Visitar upcc.pt")),
         "lead": (
-            "A self-protection app for the parish of Caranguejeira, in Leiria: today's warnings, what to do in an emergency and a family plan, in an app anyone can install straight from the website.",
-            "Uma app de autoproteção para a freguesia de Caranguejeira, em Leiria: os avisos do dia, o que fazer numa emergência e um plano familiar, numa app que qualquer pessoa instala diretamente a partir do site.",
+            "A self-protection app for the parish of Caranguejeira, in Leiria: today's risk and forecast, what to do in an emergency, push alerts, a way to report problems and an AI assistant you can talk to, in an app anyone installs straight from the website.",
+            "Uma app de autoproteção para a freguesia de Caranguejeira, em Leiria: o risco e a previsão do dia, o que fazer numa emergência, alertas no telemóvel, uma forma de reportar problemas e um assistente de IA com quem se pode falar, numa app que qualquer pessoa instala diretamente a partir do site.",
         ),
         "facts": [
             (("Role", "Papel"), ("Outside developer for the local civil protection unit", "Programador externo para a unidade local de proteção civil")),
             (("Client", "Cliente"), ("Unidade Local de Proteção Civil de Caranguejeira", "Unidade Local de Proteção Civil de Caranguejeira")),
-            (("Status", "Estado"), ("Live, installable on Android and iPhone", "No ar, instalável em Android e iPhone")),
+            (("Status", "Estado"), ("Live, version 0.16, installable on Android and iPhone", "No ar, versão 0.16, instalável em Android e iPhone")),
         ],
-        "stack": ["PWA", "JavaScript", "Service worker", "GitHub Actions", "GitHub Pages", "Pages CMS", "IPMA", "Fogos.pt"],
+        "stack": ["PWA", "JavaScript", "Supabase", "Claude API", "Web Push", "GitHub Actions", "Pages CMS", "IPMA", "Open-Meteo", "OpenStreetMap"],
         "cover": {"phones": [
-            {"src": "home.webp", "alt": ("upcc.pt home: no warnings and no fires nearby", "Início do upcc.pt: sem avisos nem incêndios perto")},
-            {"src": "avisos.webp", "alt": ("Weather warnings for the Leiria district", "Avisos do tempo para o distrito de Leiria")},
-            {"src": "agir.webp", "alt": ("What to do if…: one guide per risk", "O que fazer se…: um guia por risco")},
+            {"src": "home.webp", "alt": ("upcc.pt home turned red: an active wildfire 7.7 km away", "Início do upcc.pt a vermelho: um incêndio ativo a 7,7 km")},
+            {"src": "assistant.webp", "alt": ("The assistant: suggested questions, typed or spoken", "O assistente: perguntas sugeridas, escritas ou faladas")},
+            {"src": "map.webp", "alt": ("The parish map with fires, meeting points and closed roads", "O mapa da freguesia com incêndios, pontos de encontro e estradas cortadas")},
         ], "w": 600, "h": 1298},
         "sections": [
             (("Why", "Porquê"), [
@@ -104,34 +107,48 @@ PROJECTS = {
                     "When a storm or a wildfire hits, people need clear, local information fast, often on a bad connection. I built this app for the Unidade Local de Proteção Civil de Caranguejeira as an outside developer: the unit owns the content and the message, I build and run the app.",
                     "Quando chega uma tempestade ou um incêndio, as pessoas precisam de informação clara e local, depressa, muitas vezes com pouca rede. Construí esta app para a Unidade Local de Proteção Civil de Caranguejeira como programador externo: o conteúdo e a mensagem são da unidade, eu construo e mantenho a app.",
                 )),
+                ("p", (
+                    "It started as an offline guide. After a planning meeting with the unit at the end of November, it gained a forecast for the parish itself, a map that works without internet, push alerts, reports from residents, an admin area and an AI assistant, in about a week.",
+                    "Começou como um guia offline. Depois de uma reunião de planeamento com a unidade no fim de novembro, ganhou uma previsão para a própria freguesia, um mapa que funciona sem internet, alertas no telemóvel, relatos dos moradores, uma área de administração e um assistente de IA, em cerca de uma semana.",
+                )),
             ]),
             (("What it does", "O que faz"), [
                 ("ul", [
-                    ("Home shows the situation now: IPMA weather warnings for the district and active wildfires from Fogos.pt.",
-                     "O início mostra a situação agora: avisos do IPMA para o distrito e incêndios ativos do Fogos.pt."),
-                    ("'What to do if…' guides for earthquakes, rural fires, floods, extreme heat, storms, cold and more, written from official guidance.",
-                     "Guias «O que fazer se…» para sismos, incêndios rurais, cheias, calor extremo, tempestades, frio e outros, escritos a partir das orientações oficiais."),
-                    ("Emergency kit and grab-bag checklists that adjust to how many people live in the house, and a family plan with meeting points.",
-                     "Listas do kit de emergência e da mochila que se ajustam a quantas pessoas vivem em casa, e um plano familiar com pontos de encontro."),
-                    ("A drill timer and a short quiz to practise, plus 'warn the family', which sends your location by text message.",
-                     "Um cronómetro de simulacro e um pequeno quiz para treinar, e «avisar a família», que envia a tua localização por SMS."),
-                    ("A call-112 button always at the bottom of the screen.",
-                     "Um botão para ligar 112 sempre no fundo do ecrã."),
+                    ("Home shows the most serious local risk first: red for a fire within 10 km, then IPMA warnings, then green, with today's weather in the corner.",
+                     "O início mostra primeiro o risco local mais grave: vermelho para um incêndio a menos de 10 km, depois os avisos do IPMA, depois verde, com o tempo de hoje ao canto."),
+                    ("A forecast for Caranguejeira itself, with day cards and an hour slider for rain and gusts that shows the advice when they get dangerous.",
+                     "Uma previsão para a própria Caranguejeira, com cartões por dia e um seletor por hora para chuva e rajadas que mostra o que fazer quando ficam perigosas."),
+                    ("An AI assistant you can type or talk to: short answers in European Portuguese drawn only from the app's content, buttons to the right screens and tap-to-call numbers, a red Call 112 button when it spots an emergency, and answers read aloud.",
+                     "Um assistente de IA a quem se escreve ou fala: respostas curtas em português europeu tiradas só do conteúdo da app, botões para os ecrãs certos e números para tocar e ligar, um botão vermelho Ligar 112 quando deteta uma emergência, e respostas lidas em voz alta."),
+                    ("Push alerts by topic: a fire within 10 km, IPMA warnings, heavy rain in the next 12 hours, notices from the unit and the status of your own reports.",
+                     "Alertas no telemóvel por tema: um incêndio a menos de 10 km, avisos do IPMA, chuva forte nas próximas 12 horas, avisos da unidade e o estado dos teus relatos."),
+                    ("Report a situation, such as a fallen tree, a blocked road or flooding, with a photo and the place, and send suggestions; decided suggestions are published.",
+                     "Reportar uma situação, como uma árvore caída, uma estrada cortada ou uma inundação, com fotografia e local, e enviar sugestões; as sugestões decididas ficam públicas."),
+                    ("A parish map with fires, meeting points, reference places and closed roads that still works without internet.",
+                     "Um mapa da freguesia com incêndios, pontos de encontro, locais de referência e estradas cortadas, que funciona sem internet."),
+                    ("'What to do if…' guides, emergency kit and grab-bag checklists, a family plan, a drill timer, 'warn the family' by text message, and a Call 112 button always at the bottom.",
+                     "Guias «O que fazer se…», listas do kit e da mochila, plano familiar, cronómetro de simulacro, «avisar a família» por SMS e um botão Ligar 112 sempre no fundo do ecrã."),
                 ]),
             ]),
             (("Under the hood", "Por dentro"), [
                 ("specs", [
                     (("App", "App"), ("Plain HTML, CSS and JavaScript, no framework; a service worker caches it so it opens without a connection", "HTML, CSS e JavaScript simples, sem framework; um service worker guarda-a em cache para abrir sem rede")),
+                    (("Server", "Servidor"), ("Supabase: Postgres with row-level security for reports, suggestions, road closures and admins, private photo storage, and an admin area with sign-in", "Supabase: Postgres com segurança por linha para relatos, sugestões, estradas cortadas e administradores, armazenamento privado de fotografias e uma área de administração com autenticação")),
+                    (("Assistant", "Assistente"), ("A Supabase Edge Function calls Claude, Haiku by default: the app's content as a cached prompt of about 9,400 tokens plus the live situation, and a JSON answer whose links and phone numbers can only be the app's own. A monthly spend cap, hourly limits, no messages stored; the admin tab shows spend and usage", "Uma Edge Function do Supabase chama o Claude, Haiku por omissão: o conteúdo da app como prompt em cache de cerca de 9400 tokens mais a situação atual, e uma resposta JSON cujos links e números só podem ser os da própria app. Limite de gasto mensal, limites por hora, nenhuma mensagem guardada; o separador de administração mostra gastos e utilização")),
+                    (("Alerts", "Alertas"), ("Web Push: a database trigger starts a GitHub Actions job that sends a unit notice in about a minute, with a 10-minute check as the fallback", "Web Push: um trigger na base de dados lança uma tarefa no GitHub Actions que envia um aviso da unidade em cerca de um minuto, com uma verificação de 10 em 10 minutos como recurso")),
+                    (("Data", "Dados"), ("Fires from Fogos.pt and the forecast from Open-Meteo, fetched every 10 minutes by GitHub Actions so no key reaches the public app; IPMA for warnings, earthquakes and fire risk", "Incêndios do Fogos.pt e previsão do Open-Meteo, obtidos de 10 em 10 minutos pelo GitHub Actions para nenhuma chave chegar à app pública; IPMA para avisos, sismos e risco de incêndio")),
+                    (("Map", "Mapa"), ("The parish's roads, rivers and 97 place names saved from OpenStreetMap (about 105 KB) and drawn by the app's own renderer, so the map works offline", "As estradas, rios e 97 topónimos da freguesia guardados a partir do OpenStreetMap (cerca de 105 KB) e desenhados pela própria app, para o mapa funcionar offline")),
                     (("Content", "Conteúdo"), ("Kit, contacts, guides and texts are JSON files the unit's editors change through Pages CMS forms; each save is a commit, live about a minute later", "Kit, contactos, guias e textos são ficheiros JSON que os editores da unidade alteram em formulários do Pages CMS; cada gravação é um commit, publicado cerca de um minuto depois")),
-                    (("Wildfires", "Incêndios"), ("A GitHub Actions job fetches the Fogos.pt API every 10 minutes with a secret key, so the key never reaches the public app; an external timer keeps it on schedule", "Uma tarefa no GitHub Actions vai buscar a API do Fogos.pt de 10 em 10 minutos com uma chave secreta, para a chave nunca chegar à app pública; um temporizador externo mantém o horário")),
-                    (("Trust", "Confiança"), ("Only contacts the unit has confirmed show a number and can be called", "Só os contactos confirmados pela unidade mostram número e podem ser chamados")),
-                    (("Hosting", "Alojamento"), ("GitHub Pages on its own domain with HTTPS; installs on Android with one tap and on iPhone with a short guide", "GitHub Pages com domínio próprio e HTTPS; instala-se no Android com um toque e no iPhone com um pequeno guia")),
                 ]),
             ]),
         ],
         "gallery": [
-            {"src": "home.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Home: no warnings, no fires nearby, and how prepared your family is.", "Início: sem avisos, sem incêndios perto, e quão preparada está a família.")},
-            {"src": "avisos.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("IPMA weather warnings for the district, for the next three days.", "Avisos do IPMA para o distrito, nos próximos três dias.")},
+            {"src": "home.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Home: the most serious local risk comes first, here a real wildfire 7.7 km away when this was captured.", "Início: primeiro o risco local mais grave, aqui um incêndio real a 7,7 km no momento da captura.")},
+            {"src": "assistant.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("The assistant: type or speak, with suggested questions to start.", "O assistente: escreve ou fala, com perguntas sugeridas para começar.")},
+            {"src": "forecast.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("IPMA warnings, today's fire risk and the forecast for the parish.", "Avisos do IPMA, risco de incêndio de hoje e a previsão para a freguesia.")},
+            {"src": "map.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("The parish map, stored on the phone so it works offline.", "O mapa da freguesia, guardado no telemóvel para funcionar offline.")},
+            {"src": "notifications.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Push alerts, chosen by topic.", "Alertas no telemóvel, escolhidos por tema.")},
+            {"src": "report.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Reporting a situation to the unit, with a photo and the place.", "Reportar uma situação à unidade, com fotografia e local.")},
             {"src": "fogos.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Active wildfires in the Leiria district, from Fogos.pt.", "Incêndios ativos no distrito de Leiria, do Fogos.pt.")},
             {"src": "agir.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("What to do if…: one guide per risk.", "O que fazer se…: um guia por risco.")},
             {"src": "kit.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Emergency kit: a checklist that adjusts to the household.", "Kit de emergência: uma lista que se ajusta ao agregado.")},
@@ -266,10 +283,10 @@ PROJECTS = {
         ),
         "facts": [
             (("Role", "Papel"), ("Personal project, for fun with friends", "Projeto pessoal, para diversão entre amigos")),
-            (("Runs", "Corre"), ("Windows installer, no admin rights needed", "Instalador para Windows, sem permissões de administrador")),
+            (("Track record", "Histórico"), ("1,473 decided suggestions measured", "1473 sugestões decididas medidas")),
             (("Cost", "Custo"), ("About 0.2 cents per game analysed", "Cerca de 0,2 cêntimos por jogo analisado")),
         ],
-        "stack": ["Electron", "React", "TypeScript", "Claude Haiku", "football-data.org", "API-Football", "Excel export"],
+        "stack": ["Electron", "React", "TypeScript", "Claude Haiku", "football-data.org", "API-Football", "The Odds API", "Excel export"],
         "cover": {"src": "hero.webp", "w": 1180, "h": 900, "alt": ("Football Bets main screen: today's games, the Mission and recent picks", "Ecrã principal do Football Bets: jogos do dia, a Missão e as escolhas recentes")},
         "sections": [
             (("How an analysis works", "Como funciona uma análise"), [
@@ -282,6 +299,16 @@ PROJECTS = {
                      "Avaliar: escreves a odd a que apostarias e a app calcula o risco e o valor a partir da probabilidade estimada e mostra a odd mínima que ainda compensa."),
                 ]),
             ]),
+            (("What the numbers said", "O que os números disseram"), [
+                ("p", (
+                    "After 1,473 decided suggestions, the app's own scoreboard was clear: the analysis's chances were no better than the bookmakers' (a Brier score of 0.192 against their 0.191), and backing every suggestion lost about 6.7 cents per euro staked, most of it at odds above 3.00.",
+                    "Depois de 1473 sugestões decididas, o próprio marcador da app foi claro: as probabilidades da análise não eram melhores do que as das casas de apostas (Brier score de 0,192 contra 0,191), e apostar em todas as sugestões perdia cerca de 6,7 cêntimos por cada euro, sobretudo em odds acima de 3,00.",
+                )),
+                ("p", (
+                    "So the app changed. A bet is now suggested only when it has value: an odd of 3.00 or less, at or above its take-it-at price, and not below the bookmakers' own fair price. Many games now get no suggestion at all, which is the point. Whether that pays will take a few hundred more bets to tell.",
+                    "Por isso a app mudou. Uma aposta só é sugerida quando tem valor: odd até 3,00, igual ou acima do preço mínimo e não abaixo do preço justo das próprias casas de apostas. Muitos jogos ficam agora sem sugestão, e é essa a ideia. Se compensa, só umas centenas de apostas o dirão.",
+                )),
+            ]),
             (("Keeping it honest", "Sem ilusões"), [
                 ("ul", [
                     ("Learn from results: per risk level, how often bets won against how often the analysis said they would.",
@@ -290,11 +317,11 @@ PROJECTS = {
                      "A análise é melhor do que o mercado? Brier scores da análise contra as probabilidades das casas de apostas sem margem."),
                     ("Closing line value: compares the odd you took with the last odds before kick-off.",
                      "Closing line value: compara a odd que apanhaste com as últimas odds antes do jogo."),
-                    ("A Mission mode with a hard bankroll limit, a weekly report and an assistant chat on every screen.",
-                     "Um modo Missão com limite fixo de banca, um relatório semanal e um assistente em conversa em todos os ecrãs."),
+                    ("A Mission mode with a hard bankroll limit, a Monday report on the week before, bets grouped across 13 competitions from the Champions League to the Taça de Portugal, and an assistant chat on every screen.",
+                     "Um modo Missão com limite fixo de banca, um relatório à segunda-feira sobre a semana anterior, apostas agrupadas por 13 competições, da Liga dos Campeões à Taça de Portugal, e um assistente em conversa em todos os ecrãs."),
                 ]),
-                ("note", ("Built for fun among friends. It can't make the analysis know more about football; it only shows when it's too sure of itself.",
-                          "Feito para diversão entre amigos. Não faz a análise saber mais de futebol; só mostra quando está demasiado confiante.")),
+                ("note", ("Built for fun among friends. It can't make the analysis know more about football; it shows when it's too sure of itself, and the numbers above are why it now suggests far fewer bets.",
+                          "Feito para diversão entre amigos. Não faz a análise saber mais de futebol; mostra quando está demasiado confiante, e os números acima são a razão de agora sugerir muito menos apostas.")),
             ]),
             (("Under the hood", "Por dentro"), [
                 ("specs", [
@@ -311,6 +338,85 @@ PROJECTS = {
             {"src": "assistant.webp", "w": 1084, "h": 742, "kind": "wide", "cap": ("The assistant: ask for a pick and add it to the Mission.", "O assistente: pede uma escolha e junta-a à Missão.")},
             {"src": "mission.webp", "w": 980, "h": 800, "kind": "wide", "cap": ("Mission: the bankroll over time, in the light theme.", "Missão: a banca ao longo do tempo, no tema claro.")},
             {"src": "mybets.webp", "w": 1180, "h": 900, "kind": "wide", "cap": ("My bets: profit over time and closing line value.", "As minhas apostas: lucro ao longo do tempo e closing line value.")},
+        ],
+    },
+
+    # ------------------------------------------------------------------ Gatebreaker 3D
+    "gatebreaker-3d": {
+        "name": "Gatebreaker 3D",
+        "section": "lab",
+        "live": None,
+        "lead": (
+            "A one-lane roguelike runner for phones, made in Godot: slide, shoot gates to raise their numbers, run through the side you want and beat the boss, then spend what you earned building a village that moves through the ages.",
+            "Um runner roguelike de uma faixa para telemóvel, feito em Godot: desliza, dispara contra portões para lhes subir o número, passa pelo lado que quiseres e vence o boss, depois gasta o que ganhaste a construir uma aldeia que avança pelas eras.",
+        ),
+        "facts": [
+            (("Role", "Papel"), ("Personal project: game design, code and economy", "Projeto pessoal: design do jogo, código e economia")),
+            (("Engine", "Motor"), ("Godot 4.7, portrait, Android", "Godot 4.7, vertical, Android")),
+            (("Status", "Estado"), ("Playable prototype with a signed Android build", "Protótipo jogável com build Android assinada")),
+        ],
+        "stack": ["Godot 4.7", "GDScript", "3D", "Android"],
+        "cover": {"phones": [
+            {"src": "title.webp", "alt": ("Gatebreaker title screen with the rules in four lines", "Ecrã inicial do Gatebreaker com as regras em quatro linhas")},
+            {"src": "gameplay.webp", "alt": ("A run: two gates ahead, one with a number to raise", "Uma corrida: dois portões à frente, um com número para subir")},
+            {"src": "boss.webp", "alt": ("The boss at the end of a stage", "O boss no fim de uma fase")},
+        ], "w": 450, "h": 800},
+        "sections": [
+            (("The run", "A corrida"), [
+                ("ul", [
+                    ("Drag left or right anywhere on the screen; your hero shoots on their own.",
+                     "Arrasta para a esquerda ou para a direita em qualquer sítio do ecrã; o herói dispara sozinho."),
+                    ("Shoot a gate to raise its number, then run through the side you want.",
+                     "Dispara contra um portão para lhe subir o número e passa pelo lado que quiseres."),
+                    ("Grab weapons and pick powers along the way; some powers combine into combos.",
+                     "Apanha armas e escolhe poderes pelo caminho; alguns poderes combinam-se em combos."),
+                    ("Beat the boss at the end of each stage. New enemy types change the plan: shield bearers that shrug off plain shots, chargers, healers and splitters.",
+                     "Vence o boss no fim de cada fase. Novos tipos de inimigos mudam a estratégia: escudeiros que aguentam tiros simples, investidores, curandeiros e inimigos que se dividem."),
+                ]),
+            ]),
+            (("The village and the ages", "A aldeia e as eras"), [
+                ("p", (
+                    "Defeated enemies and animals drop food, wood, stone and gold, which you keep when the run ends and spend on buildings. Build enough and the Town Center takes the village into the next age, with new weapons, tougher enemies and a new boss.",
+                    "Os inimigos e animais derrotados deixam comida, madeira, pedra e ouro, que guardas no fim da corrida e gastas em edifícios. Constrói o suficiente e o Centro da Vila leva a aldeia para a era seguinte, com armas novas, inimigos mais duros e um novo boss.",
+                )),
+                ("table", {
+                    "head": [("Age", "Era"), ("Weapons", "Armas"), ("Boss", "Boss")],
+                    "rows": [
+                        [("Stone", "Pedra"), ("Stones, spear, throwing axe, bow", "Pedras, lança, machado de arremesso, arco"), ("Mammoth", "Mamute")],
+                        [("Bronze", "Bronze"), ("Sling, javelin, bronze axe, composite bow", "Funda, dardo, machado de bronze, arco composto"), ("Bronze Champion", "Campeão de Bronze")],
+                        [("Iron", "Ferro"), ("Throwing knives, iron javelin, iron axe, crossbow", "Facas de arremesso, dardo de ferro, machado de ferro, besta"), ("Iron Warlord", "Senhor da Guerra de Ferro")],
+                        [("Medieval", "Medieval"), ("Steel knives, fire pots, battle axe, longbow", "Facas de aço, potes de fogo, machado de batalha, arco longo"), ("Black Knight", "Cavaleiro Negro")],
+                        [("Gunpowder", "Pólvora"), ("Flintlock pistol, musket, blunderbuss, hand mortar", "Pistola de pederneira, mosquete, bacamarte, morteiro de mão"), ("Cannon General", "General dos Canhões")],
+                    ],
+                }),
+            ]),
+            (("Built to come back to", "Feito para voltar"), [
+                ("ul", [
+                    ("Building and age timers keep running while the game is closed, with one builder, so there's always a next thing to finish.",
+                     "Os tempos de construção e de mudança de era continuam a contar com o jogo fechado, com um só construtor, por isso há sempre algo a terminar."),
+                    ("A 28-day season pass with free and premium rewards, three daily quests and a 7-day login calendar.",
+                     "Um passe de temporada de 28 dias com recompensas gratuitas e premium, três missões diárias e um calendário de 7 dias de entradas."),
+                    ("'Close calls' on the run-over screen: how much health the boss had left, what's missing for the next upgrade, how far you were from your best.",
+                     "«Por um triz» no ecrã de fim de corrida: quanta vida restava ao boss, o que falta para a próxima melhoria e quão perto ficaste do teu recorde."),
+                    ("Optional rewarded ads (a revive, double the haul, free chests), capped at 15 a day. For now they're a stand-in screen, and purchases are test-only, until a real ad network and Google Play billing are connected.",
+                     "Anúncios opcionais com recompensa (reviver, duplicar o saque, baús grátis), no máximo 15 por dia. Por agora são um ecrã de substituição, e as compras são só de teste, até ligar uma rede de anúncios real e a faturação do Google Play."),
+                ]),
+            ]),
+            (("Under the hood", "Por dentro"), [
+                ("specs", [
+                    (("Engine", "Motor"), ("Godot 4.7 with GDScript, laid out for phones held upright", "Godot 4.7 com GDScript, pensado para o telemóvel na vertical")),
+                    (("Tuning", "Afinação"), ("Every number, from building costs and timers to drops and season rewards, lives in one data file, so balancing never touches game code", "Todos os números, dos custos e tempos de construção às recompensas da temporada, estão num único ficheiro de dados, por isso afinar nunca mexe no código do jogo")),
+                    (("Build", "Build"), ("A signed Android APK, plus the store icon, feature graphic and listing text ready", "Um APK Android assinado, com o ícone, a imagem de destaque e o texto da loja prontos")),
+                ]),
+            ]),
+        ],
+        "gallery": [
+            {"src": "village.webp", "w": 1600, "h": 700, "kind": "wide", "cap": ("The village: tap a building to upgrade it; the Town Center advances the age.", "A aldeia: toca num edifício para o melhorar; o Centro da Vila faz avançar a era.")},
+            {"src": "first-run.webp", "w": 1600, "h": 700, "kind": "wide", "cap": ("The first ten minutes, from the first run to the first building.", "Os primeiros dez minutos, da primeira corrida ao primeiro edifício.")},
+            {"src": "season.webp", "w": 1600, "h": 700, "kind": "wide", "cap": ("Ages, a run and the Season of the Sun pass.", "Eras, uma corrida e o passe Temporada do Sol.")},
+            {"src": "outfits.webp", "w": 1370, "h": 1140, "kind": "wide", "cap": ("The Iron Age village and the hero's outfits.", "A aldeia na Idade do Ferro e as roupas do herói.")},
+            {"src": "enemies.webp", "w": 450, "h": 800, "kind": "phone", "cap": ("Enemies closing in on the lane.", "Inimigos a aproximar-se na faixa.")},
+            {"src": "railgun.webp", "w": 450, "h": 800, "kind": "phone", "cap": ("Choosing a gate, with the hint on screen.", "Escolher um portão, com a dica no ecrã.")},
         ],
     },
 
