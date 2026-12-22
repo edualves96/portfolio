@@ -267,7 +267,7 @@ PROJECTS = {
                 ("table", {
                     "head": [("Stage", "Fase"), ("What's in it", "O que inclui")],
                     "rows": [
-                        [("Live", "No ar"), ("5aside.site: sign-in and profile, installable on the phone, opens without a connection. Not open to new players yet", "5aside.site: entrada e perfil, instalável no telemóvel, abre sem ligação. Ainda não está aberto a novos jogadores")],
+                        [("Live", "No ar"), ("5aside.site: the app itself, installable on the phone and opening without a connection. Email sign-in and profiles are built, but not open to players yet", "5aside.site: a app em si, instalável no telemóvel e a abrir sem ligação. A entrada por email e o perfil já estão feitos, mas ainda não estão abertos aos jogadores")],
                         [("In the demo", "Na demonstração"), ("Teams, games and attendance, finding players, balancing sides, polls and pitch money, on sample data", "Equipas, jogos e presenças, encontrar jogadores, equilibrar equipas, sondagens e contas do campo, com dados de exemplo")],
                         [("Next", "A seguir"), ("Moving each of those to the real database, starting with teams, then reminders on the phone", "Passar cada uma dessas partes para a base de dados real, a começar pelas equipas, e depois lembretes no telemóvel")],
                         [("Later", "Mais tarde"), ("A team subscription, matches against other teams and tournaments", "Uma subscrição por equipa, jogos contra outras equipas e torneios")],
