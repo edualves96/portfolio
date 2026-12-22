@@ -27,7 +27,7 @@ A developer who ships whole products, not tickets: co-founded and built a rental
 ## Operating Context
 
 - Day job: Software Developer at GetGain Solutions, Leiria (since 2024-03). Multi-tenant industrial ERP/MES; .NET 8/10, ASP.NET Core, Blazor Server, SQL Server/SSDT, integrations, reporting. Runs four projects in parallel and coordinates other developers.
-- Home projects: EZLuga, FindYourClub, protecao_civil (upcc.pt), 5aside (in development; demo public, foundations at 5aside.site), football-bets, gatebreaker-3d, hand-gestures, hands-3d, HomeControl, alexa-drive-agent, ReleasesGGS (internal tool at work), app-launch-motion.
+- Home projects: EZLuga, FindYourClub, protecao_civil (upcc.pt), 5aside (in development; demo public, foundations at 5aside.site), Vende o Teu Carro (interactive prototype, public mockup only), AI Mentoring (working MVP, not launched, no public link), football-bets, gatebreaker-3d, hand-gestures, hands-3d, HomeControl, alexa-drive-agent, ReleasesGGS (internal tool at work), app-launch-motion.
 - Off the keyboard: youth goalkeeper coach since 2021.
 
 ## Capabilities and Constraints

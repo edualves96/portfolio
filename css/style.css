@@ -384,6 +384,10 @@ p { text-wrap: pretty; }
 }
 
 /* Lab layout */
+.tile--vtc { grid-column: span 5; }
+.tile--aim { grid-column: span 7; }
+.tile--vtc .tile__media--phone img { border-radius: var(--r); box-shadow: 0 0 0 1px var(--line-2); }
+.tile--aim .tile__media--bleed img { object-position: 50% 0; }
 .tile--hands { grid-column: span 7; }
 .tile--bets { grid-column: span 5; }
 .tile--home, .tile--gestures, .tile--drive { grid-column: span 4; }
@@ -625,6 +629,7 @@ p { text-wrap: pretty; }
   .tile--ezluga, .tile--upcc { grid-column: span 6; }
   .tile__media--ezluga img { width: 100%; }
   .chat { position: relative; left: auto; bottom: auto; width: auto; max-width: 360px; margin: -40px 28px 28px 0; }
+  .tile--vtc, .tile--aim { grid-column: span 6; }
   .tile--hands, .tile--bets { grid-column: span 12; }
   .tile--home, .tile--gestures, .tile--drive { grid-column: span 4; }
 }

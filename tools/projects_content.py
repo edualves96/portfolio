@@ -8,7 +8,7 @@ Body blocks: ("p", pair) | ("ul", [pair, ...]) | ("specs", [(pair_label, pair_va
 Gallery items: {"src", "w", "h", "kind": "wide" | "phone", "cap": pair}
 """
 
-ORDER = ["ezluga", "upcc", "findyourclub", "5aside", "hands-3d", "football-bets", "gatebreaker-3d", "homecontrol", "hand-gestures", "drive-helper"]
+ORDER = ["ezluga", "upcc", "findyourclub", "5aside", "vende-o-teu-carro", "ai-mentoring", "hands-3d", "football-bets", "gatebreaker-3d", "homecontrol", "hand-gestures", "drive-helper"]
 
 PROJECTS = {
     # ------------------------------------------------------------------ EZLuga
@@ -294,6 +294,177 @@ PROJECTS = {
             {"src": "balance.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Balanced sides: 6.6 against 6.6 (demo).", "Equipas equilibradas: 6,6 contra 6,6 (demonstração).")},
             {"src": "poll.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("A poll for the team dinner (demo).", "Uma sondagem para o jantar da equipa (demonstração).")},
             {"src": "money.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Who has paid for the pitch, and the planned team subscription. Nothing is charged in the demo.", "Quem já pagou o campo, e a subscrição de equipa planeada. Na demonstração nada é cobrado.")},
+        ],
+    },
+
+    # ------------------------------------------------------------------ Vende o Teu Carro
+    "vende-o-teu-carro": {
+        "name": "Vende o Teu Carro",
+        "section": "lab",
+        "live": ("https://edualves96.github.io/carsales/?demo", ("Open the prototype", "Abrir o protótipo")),
+        "lead": (
+            "A concept for selling a car privately without ever meeting the buyer. One company inspects the car, agrees the price with the owner, deals with the buyers and handles the payment. The interactive prototype covers the public site, the seller's dashboard and the staff area.",
+            "Um conceito para vender um carro entre particulares sem nunca conhecer o comprador. Uma empresa inspeciona o carro, combina o preço com o dono, trata dos compradores e do pagamento. O protótipo interativo cobre o site público, o painel do vendedor e a área interna da equipa.",
+        ),
+        "facts": [
+            (("Role", "Papel"), ("Design and development", "Design e desenvolvimento")),
+            (("Status", "Estado"), ("Interactive prototype; a version with a real server has been started", "Protótipo interativo; já foi começada uma versão com servidor")),
+            (("Runs", "Corre"), ("In the browser, installable on the phone", "No browser, instalável no telemóvel")),
+        ],
+        "stack": ["Next.js 16", "React 19", "TypeScript", "PWA", "GitHub Pages"],
+        "cover": {"phones": [
+            {"src": "home.webp", "alt": ("Home page of the prototype: sell your car, never meet the buyer", "Página inicial do protótipo: vende o teu carro, nunca conheces o comprador")},
+            {"src": "sale.webp", "alt": ("The seller's dashboard, with the sale drawn as numbered motorway exits", "O painel do vendedor, com a venda desenhada como saídas de autoestrada numeradas")},
+            {"src": "car.webp", "alt": ("A sample car page with its price and a button to book a visit", "Página de um carro de exemplo, com o preço e um botão para marcar visita")},
+        ], "w": 600, "h": 1298},
+        "sections": [
+            (("The idea", "A ideia"), [
+                ("p", (
+                    "Selling a car yourself usually means calls from strangers, haggling and visits that never happen. In this concept a company stands in the middle, so the seller and the buyer each talk only to it. A person sees the car and agrees the price with the owner before anything is published: there is no automatic valuation and no self-service listing.",
+                    "Vender um carro por conta própria costuma significar chamadas de desconhecidos, regateio e visitas que nunca acontecem. Neste conceito há uma empresa no meio, e tanto o vendedor como o comprador falam só com ela. Uma pessoa vê o carro e combina o preço com o dono antes de se publicar o que quer que seja: não há avaliação automática nem anúncios feitos pelo próprio.",
+                )),
+                ("p", (
+                    "The name means “Sell Your Car” and is still a working title.",
+                    "O nome ainda é provisório.",
+                )),
+            ]),
+            (("One sale, six exits", "Uma venda, seis saídas"), [
+                ("p", (
+                    "The look comes from Portuguese motorway signs at night: dark asphalt, navy panels and numbered exits. The numbering does a job. A sale has six steps, each one is an exit, and the public site, the seller and the staff all use the same numbers.",
+                    "O aspeto vem da sinalização das autoestradas portuguesas à noite: asfalto escuro, painéis azuis e saídas numeradas. A numeração tem uma função. Uma venda tem seis passos, cada um é uma saída, e o site público, o vendedor e a equipa usam todos os mesmos números.",
+                )),
+                ("flow", [
+                    (("Call", "Chamada"), ("The owner asks for a call to talk about the car.", "O dono pede uma chamada para falar do carro.")),
+                    (("Inspection", "Inspeção"), ("Staff check the car against a ten-point list and take the photos.", "A equipa verifica o carro com uma lista de dez pontos e tira as fotografias.")),
+                    (("Agreed price", "Preço acordado"), ("Set with the owner by someone who has seen the car.", "Combinado com o dono por quem viu o carro.")),
+                    (("Listing", "Anúncio"), ("Published with the photos and the inspection report.", "Publicado com as fotografias e o relatório da inspeção.")),
+                    (("Buyer", "Comprador"), ("Questions, visits and offers all go through the company.", "Perguntas, visitas e propostas passam todas pela empresa.")),
+                    (("Payment and handover", "Pagamento e entrega"), ("The buyer pays, the car is handed over and the seller gets the money.", "O comprador paga, o carro é entregue e o vendedor recebe o dinheiro.")),
+                ]),
+            ]),
+            (("What you can try", "O que podes experimentar"), [
+                ("ul", [
+                    ("Ask for a call, filter the sample cars, open one and request a visit, ask a question or make an offer.",
+                     "Pedir uma chamada, filtrar os carros de exemplo, abrir um e marcar visita, fazer uma pergunta ou uma proposta."),
+                    ("Create a seller account: the form checks that the tax number (NIF) is well formed and turns away company numbers.",
+                     "Criar uma conta de vendedor: o formulário verifica se o NIF está bem formado e recusa números de empresas."),
+                    ("Follow a sale as the owner, with its current exit, views, visits and offers.",
+                     "Acompanhar uma venda como dono, com a saída em que está, visualizações, visitas e propostas."),
+                    ("Work as staff: move cars from exit to exit, log calls, book visits in the calendar and undo a step taken by mistake.",
+                     "Trabalhar como equipa: passar carros de saída em saída, registar chamadas, marcar visitas na agenda e desfazer um passo dado por engano."),
+                    ("Fill in the inspection checklist and see it become the report buyers read on the car's page.",
+                     "Preencher a lista de inspeção e vê-la tornar-se o relatório que os compradores leem na página do carro."),
+                    ("Follow the built-in guided tour, which goes through all of it in about 15 minutes.",
+                     "Seguir a visita guiada incluída, que passa por tudo em cerca de 15 minutos."),
+                ]),
+                ("note", (
+                    "This is a prototype, not a real service. The cars, people and figures are sample data, drawings stand in for the photos, and nobody receives the forms: what you type stays in your own browser. It opens in Portuguese, with an English switch at the top.",
+                    "Isto é um protótipo, não um serviço real. Os carros, as pessoas e os números são dados de exemplo, há desenhos no lugar das fotografias e ninguém recebe os formulários: o que escreveres fica no teu browser.",
+                )),
+            ]),
+            (("Under the hood", "Por dentro"), [
+                ("specs", [
+                    (("App", "App"), ("Next.js with React and TypeScript, exported as static pages, so the prototype runs without a server", "Next.js com React e TypeScript, exportado em páginas estáticas, para o protótipo funcionar sem servidor")),
+                    (("Data", "Dados"), ("Sample data plus a small store in the browser. All the screens read from it, so what staff change shows up on the public pages too, and one button puts it back to the start", "Dados de exemplo e um pequeno armazém no browser. Todos os ecrãs leem dele, por isso o que a equipa altera aparece também nas páginas públicas, e um botão volta a pôr tudo como no início")),
+                    (("Languages", "Línguas"), ("Portuguese and English from one dictionary, switchable on every screen", "Português e inglês a partir de um só dicionário, com troca em todos os ecrãs")),
+                    (("Phone", "Telemóvel"), ("Designed for the phone first, installable, with the main actions within thumb's reach", "Desenhado primeiro para o telemóvel, instalável, com as ações principais ao alcance do polegar")),
+                    (("Next", "A seguir"), ("A version with real accounts and a shared database has been started. It isn't public", "Já foi começada uma versão com contas reais e uma base de dados partilhada. Não é pública")),
+                ]),
+            ]),
+        ],
+        "gallery": [
+            {"src": "desk-sale.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The seller's dashboard: where the sale is, and how the listing is doing (sample data).", "O painel do vendedor: em que ponto está a venda e como corre o anúncio (dados de exemplo).")},
+            {"src": "desk-board.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The staff board, with every car under its exit (sample data).", "O quadro da equipa, com cada carro na sua saída (dados de exemplo).")},
+            {"src": "desk-buy.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("Browsing cars, with the inspection result on each one (sample data).", "Procurar carros, com o resultado da inspeção em cada um (dados de exemplo).")},
+            {"src": "desk-car.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("A car's page. A drawing stands in for the photos (sample data).", "A página de um carro. Um desenho ocupa o lugar das fotografias (dados de exemplo).")},
+            {"src": "home.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("The home page on a phone.", "A página inicial no telemóvel.")},
+            {"src": "car.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("A car's page, with the visit button always in reach (sample data).", "A página de um carro, com o botão de visita sempre à mão (dados de exemplo).")},
+            {"src": "sell.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Telling the company about the car, number plate first.", "Falar do carro à empresa, a começar pela matrícula.")},
+        ],
+    },
+
+    # ------------------------------------------------------------------ AI Mentoring
+    "ai-mentoring": {
+        "name": "AI Mentoring",
+        "section": "lab",
+        "live": None,
+        "lead": (
+            "Specialist AI mentors for people who have a software idea and don't code. The mentor plans the next step, writes a prompt to paste into the AI they already use, and reviews what comes back. It's a working MVP that hasn't launched yet.",
+            "Mentores de IA especializados para quem tem uma ideia de software e não programa. O mentor planeia o passo seguinte, escreve um prompt para colar na IA que a pessoa já usa e revê o que ela devolve. É um MVP a funcionar que ainda não foi lançado.",
+        ),
+        "facts": [
+            (("Role", "Papel"), ("Personal project: product, design and code", "Projeto pessoal: produto, design e código")),
+            (("Status", "Estado"), ("Working MVP, not launched yet", "MVP a funcionar, ainda por lançar")),
+            (("Runs", "Corre"), ("In the browser, in English and Portuguese", "No browser, em inglês e português")),
+        ],
+        "stack": ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Claude API", "Supabase", "Stripe"],
+        "cover": {"src": "home.webp", "w": 1600, "h": 1000, "alt": ("AI Mentoring home page, laid out like an assembly manual with four numbered steps", "Página inicial do AI Mentoring, desenhada como um manual de montagem com quatro passos numerados")},
+        "sections": [
+            (("The idea", "A ideia"), [
+                ("p", (
+                    "A general AI assistant can write the code, but it often doesn't bring up what a professional in the field would. Ask for an invoicing app and it may store money as decimals, where rounding errors add up. A mentor here knows one field and asks the questions that come with it.",
+                    "Um assistante de IA geral consegue escrever o código, mas muitas vezes não levanta as questões que um profissional da área levantaria. Pede-se uma app de faturação e ele pode guardar o dinheiro em decimais, onde os erros de arredondamento se acumulam. Aqui, cada mentor conhece uma área e faz as perguntas que ela exige.",
+                )),
+                ("p", (
+                    "It deliberately doesn't write the app. The person's own AI does the building, the mentor teaches them to direct it, and the goal is that they stop needing the mentor.",
+                    "De propósito, não escreve a aplicação. Quem constrói é a IA da própria pessoa, o mentor ensina-a a dirigi-la, e o objetivo é que deixe de precisar do mentor.",
+                )),
+            ]),
+            (("How a project goes", "Como corre um projeto"), [
+                ("flow", [
+                    (("Describe the idea", "Descrever a ideia"), ("Pick a mentor, say what you want to build, which AI tool you use and how much you've coded.", "Escolher um mentor, dizer o que se quer construir, que ferramenta de IA se usa e que experiência se tem.")),
+                    (("Plan it", "Planear"), ("The mentor asks what an expert would ask and cuts the idea down to a first version.", "O mentor pergunta o que um especialista perguntaria e reduz a ideia a uma primeira versão.")),
+                    (("Copy the prompt", "Copiar o prompt"), ("Each step comes with a prompt written for that AI tool, in a card with a copy button.", "Cada passo traz um prompt escrito para essa ferramenta, num cartão com botão de copiar.")),
+                    (("Bring back the result", "Trazer o resultado"), ("Paste what the AI made and the mentor reviews it and gives the next step.", "Cola-se o que a IA fez, e o mentor revê e dá o passo seguinte.")),
+                ]),
+            ]),
+            (("What's built", "O que já está feito"), [
+                ("ul", [
+                    ("Two mentors: Clara for accounting and invoicing software, and Leo for web apps and SaaS.",
+                     "Dois mentores: a Clara, para software de contabilidade e faturação, e o Leo, para aplicações web e SaaS."),
+                    ("A chat that streams its answers, with every prompt ready to copy.",
+                     "Um chat que mostra a resposta à medida que é escrita, com cada prompt pronto a copiar."),
+                    ("Project memory: a finished session is summarised, and the next one starts from there.",
+                     "Memória do projeto: cada sessão terminada é resumida, e a seguinte começa a partir daí."),
+                    ("Accounts, and plans with a monthly number of questions. If the mentor fails to answer, the question is given back.",
+                     "Contas e planos com um número de perguntas por mês. Se o mentor não conseguir responder, a pergunta é devolvida."),
+                    ("Stripe subscriptions, built but not switched on.",
+                     "Subscrições com Stripe, feitas mas ainda não ligadas."),
+                ]),
+            ]),
+            (("Testing the mentors", "Testar os mentores"), [
+                ("p", (
+                    "A small change to a mentor's instructions can quietly make its answers worse, so they have their own test set: 37 situations, from a beginner's first message to a flawed database design pasted in for review. Each one is sent exactly as the chat would send it, and a second Claude model grades the reply against written criteria.",
+                    "Uma pequena alteração nas instruções de um mentor pode piorar as respostas sem se dar por isso, por isso eles têm os seus próprios testes: 37 situações, da primeira mensagem de um principiante a uma base de dados com erros colada para revisão. Cada uma é enviada tal como o chat a enviaria, e um segundo modelo Claude avalia a resposta segundo critérios escritos.",
+                )),
+                ("table", {
+                    "head": [("First run, free plan, December 2026", "Primeira ronda, plano grátis, dezembro de 2026"), ("Result", "Resultado")],
+                    "rows": [
+                        [("Answers that meet every criterion", "Respostas que cumprem todos os critérios"), ("79% (±11 points)", "79% (±11 pontos)")],
+                        [("Single criteria met", "Critérios cumpridos, um a um"), ("91%", "91%")],
+                    ],
+                }),
+                ("note", (
+                    "The situations were written for this project and an AI does the grading, so this is a baseline to compare changes against, not an independent score.",
+                    "As situações foram escritas para este projeto e quem avalia é uma IA, por isso isto é uma base para comparar alterações, não uma nota independente.",
+                )),
+            ]),
+            (("Under the hood", "Por dentro"), [
+                ("specs", [
+                    (("Mentors", "Mentores"), ("Each one is a persona plus the knowledge of its field, on top of one shared teaching method. Adding a mentor means adding a file", "Cada um é uma personagem com o conhecimento da sua área, sobre um método de ensino comum. Juntar um mentor é juntar um ficheiro")),
+                    (("Claude API", "API Claude"), ("Streamed replies, with the mentor's instructions cached and shared between users so they aren't processed from scratch on every question", "Respostas em streaming, com as instruções do mentor em cache e partilhadas entre utilizadores, para não serem processadas do zero a cada pergunta")),
+                    (("Limits", "Limites"), ("One database function reserves each question, so two quick messages can't both use the last one", "Uma só função na base de dados reserva cada pergunta, para duas mensagens rápidas não gastarem ambas a última")),
+                    (("Data", "Dados"), ("Supabase, with every table closed to the public. The server reads and writes only for the signed-in user", "Supabase, com todas as tabelas fechadas ao público. O servidor só lê e escreve em nome do utilizador com sessão iniciada")),
+                    (("Payments", "Pagamentos"), ("Stripe Checkout and customer portal, with a webhook that keeps the plan in sync and handles each event once", "Stripe Checkout e portal do cliente, com um webhook que mantém o plano certo e trata cada evento uma só vez")),
+                    (("Before launch", "Antes de lançar"), ("Putting it online, sign-up emails that reach everyone, and the privacy policy and terms", "Pôr o site no ar, emails de registo que cheguem a toda a gente e a política de privacidade e os termos")),
+                ]),
+            ]),
+        ],
+        "gallery": [
+            {"src": "steps.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The four steps, with a mentor's note on the last one. Step 1 is a working form.", "Os quatro passos, com uma nota do mentor no último. O passo 1 é um formulário que funciona.")},
+            {"src": "mentors.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("Two mentors are ready and two are announced.", "Dois mentores estão prontos e dois estão anunciados.")},
+            {"src": "new-project.webp", "w": 1160, "h": 725, "kind": "wide", "cap": ("Starting a project: choose a mentor and describe the idea.", "Começar um projeto: escolher um mentor e descrever a ideia.")},
+            {"src": "chat.webp", "w": 800, "h": 500, "kind": "wide", "cap": ("A prompt card in the chat. This is the app's built-in sample reply, not a live answer.", "Um cartão de prompt no chat. Esta é a resposta de exemplo da app, não uma resposta real.")},
         ],
     },
 

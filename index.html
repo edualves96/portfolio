@@ -130,14 +130,14 @@
     <section class="section wrap" id="lab" aria-labelledby="lab-title">
       <header class="section__head" data-reveal>
         <h2 id="lab-title" data-i18n="lab.title">Lab: what I build at home</h2>
-        <p data-i18n="lab.sub">Experiments that solve my own problems, packaged so friends and family can use them too.</p>
+        <p data-i18n="lab.sub">Experiments and early products, from tools I use at home to apps that haven't launched yet.</p>
       </header>
 
       <div class="bento bento--lab" data-spotlight>
         <article class="tile tile--trio" data-reveal>
           <div class="tile__body">
             <h3 class="tile__title">5aside</h3>
-            <p class="tile__role" data-i18n="five.role">New&nbsp;· in development</p>
+            <p class="tile__role" data-i18n="five.role">In development</p>
             <p class="tile__desc" data-i18n="five.desc">A web app that runs a casual 5-a-side group: who's coming, who can fill in, how to split the sides and who still owes for the pitch. The foundations are live at 5aside.site, and the whole app can be tried in a demo.</p>
             <ul class="chips" aria-label="Stack"><li>React</li><li>TypeScript</li><li>PWA</li><li>Supabase</li><li>Tailwind CSS</li><li>Cloudflare</li></ul>
             <div class="tile__links"><a class="tile__more" href="projects/5aside/"><span data-i18n="tile.more">See the project</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="tile__link" href="https://edualves96.github.io/peladinhas/" target="_blank" rel="noopener"><span data-i18n="five.demo">Try the demo</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></div>
@@ -146,6 +146,32 @@
             <img src="assets/projects/5aside/home.webp" width="600" height="1298" loading="lazy" decoding="async" alt="5aside demo: the next game has 6 of 10 players" data-i18n-attr="alt:five.alt1">
             <img src="assets/projects/5aside/find.webp" width="600" height="1298" loading="lazy" decoding="async" alt="5aside demo: inviting players near the pitch" data-i18n-attr="alt:five.alt2">
             <img src="assets/projects/5aside/balance.webp" width="600" height="1298" loading="lazy" decoding="async" alt="5aside demo: two balanced sides of five" data-i18n-attr="alt:five.alt3">
+          </div>
+        </article>
+
+        <article class="tile tile--vtc" data-reveal>
+          <div class="tile__body">
+            <h3 class="tile__title">Vende o Teu Carro</h3>
+            <p class="tile__role" data-i18n="vtc.role">Interactive prototype</p>
+            <p class="tile__desc" data-i18n="vtc.desc">A concept for selling a car privately without ever meeting the buyer. The prototype covers the public site, the seller's dashboard and the staff area, all on sample data.</p>
+            <ul class="chips" aria-label="Stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>PWA</li></ul>
+            <div class="tile__links"><a class="tile__more" href="projects/vende-o-teu-carro/"><span data-i18n="tile.more">See the project</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="tile__link" href="https://edualves96.github.io/carsales/?demo" target="_blank" rel="noopener"><span data-i18n="vtc.open">Open the prototype</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></div>
+          </div>
+          <div class="tile__media tile__media--phone">
+            <img src="assets/projects/vende-o-teu-carro/sale.webp" width="600" height="1298" loading="lazy" decoding="async" alt="Vende o Teu Carro prototype: a sale drawn as numbered motorway exits, with sample data" data-i18n-attr="alt:vtc.alt">
+          </div>
+        </article>
+
+        <article class="tile tile--aim" data-reveal style="--d:1">
+          <div class="tile__media tile__media--bleed">
+            <img src="assets/projects/ai-mentoring/home.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="AI Mentoring home page: build it yourself, with instructions from a pro, in four numbered steps" data-i18n-attr="alt:aim.alt">
+          </div>
+          <div class="tile__body">
+            <h3 class="tile__title">AI Mentoring</h3>
+            <p class="tile__role" data-i18n="aim.role">Working MVP&nbsp;· not launched yet</p>
+            <p class="tile__desc" data-i18n="aim.desc">Specialist AI mentors for people who have a software idea and don't code. The mentor plans the next step, writes a prompt for the AI they already use and reviews what comes back. It doesn't write the app for them.</p>
+            <ul class="chips" aria-label="Stack"><li>Next.js</li><li>TypeScript</li><li>Claude API</li><li>Supabase</li><li>Stripe</li></ul>
+            <div class="tile__links"><a class="tile__more" href="projects/ai-mentoring/"><span data-i18n="tile.more">See the project</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
           </div>
         </article>
 
@@ -341,7 +367,7 @@
       <div class="wrap">
         <div class="tools" data-reveal>
           <div><h3 data-i18n="tools.lang">Languages</h3><p>C#&nbsp;· TypeScript&nbsp;· JavaScript&nbsp;· Go&nbsp;· Python&nbsp;· T&#8209;SQL&nbsp;· HTML/CSS</p></div>
-          <div><h3>Frontend</h3><p>React&nbsp;· Blazor&nbsp;· Vite&nbsp;· Tailwind&nbsp;· shadcn/ui&nbsp;· three.js&nbsp;· Electron&nbsp;· Syncfusion</p></div>
+          <div><h3>Frontend</h3><p>React&nbsp;· Next.js&nbsp;· Blazor&nbsp;· Vite&nbsp;· Tailwind&nbsp;· shadcn/ui&nbsp;· three.js&nbsp;· Electron&nbsp;· Syncfusion</p></div>
           <div><h3>Backend</h3><p>ASP.NET Core&nbsp;· Node.js&nbsp;· Go/Echo&nbsp;· EF Core&nbsp;· Dapper&nbsp;· Hangfire&nbsp;· SignalR</p></div>
           <div><h3 data-i18n="tools.data">Data</h3><p>SQL Server&nbsp;· PostgreSQL&nbsp;· Supabase&nbsp;· Redis&nbsp;· MinIO&nbsp;· SSDT/DACPAC</p></div>
           <div><h3 data-i18n="tools.ai">AI</h3><p>Claude API&nbsp;· Claude Code&nbsp;· MCP&nbsp;· MediaPipe&nbsp;· OpenCV</p></div>

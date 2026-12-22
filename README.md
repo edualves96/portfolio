@@ -32,7 +32,7 @@ The email address is assembled in `js/main.js` from `data-u` and `data-d` on the
 
 ## Project pages
 
-Each project has its own page at `projects/<name>/` (EZLuga, upcc.pt, FindYourClub, 5aside, Hands 3D, Football Bets, Gatebreaker 3D, HomeControl, Hand Gestures, Drive Helper), linked from the home page tiles.
+Each project has its own page at `projects/<name>/` (EZLuga, upcc.pt, FindYourClub, 5aside, Vende o Teu Carro, AI Mentoring, Hands 3D, Football Bets, Gatebreaker 3D, HomeControl, Hand Gestures, Drive Helper), linked from the home page tiles.
 
 The pages are generated: don't edit `projects/*/index.html` by hand.
 

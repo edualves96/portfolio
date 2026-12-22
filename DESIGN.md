@@ -266,7 +266,7 @@ A single scrolling column, left-aligned, in a centred container of min(100% minu
 
 Sections are separated by clamp(104px, 12vw, 168px) of ground. The first section after the hero sits tighter (48 to 80px) so the top edge of the product bento shows in the first viewport. Section heads are capped at 760px and sit 48px above their content (32px in the toolbox).
 
-The bento is a 12-column grid with a 16px gap. Products run 8 + 4, then one full-width tile split 5:7 inside. The lab runs 7 + 5, then 4 + 4 + 4. Split sections use two columns at 7:5 (day job) or 5:7 (AI, about) with fluid gaps of 32 to 88px. Lists are drawn as rows on hairlines rather than as boxes: the stack spec, AI principles, tool groups, timeline, calibration table and voice lines.
+The bento is a 12-column grid with a 16px gap. Products run 8 + 4, then one full-width tile split 5:7 inside. The lab opens and closes with a full-width tile; between them it runs 5 + 7, 7 + 5, then 4 + 4 + 4. Split sections use two columns at 7:5 (day job) or 5:7 (AI, about) with fluid gaps of 32 to 88px. Lists are drawn as rows on hairlines rather than as boxes: the stack spec, AI principles, tool groups, timeline, calibration table and voice lines.
 
 Inside blocks the rhythm is loose but consistent: clusters of chips and buttons gap 6 to 12px, elements inside a block 14 to 24px, blocks 28 to 56px. Tiles pad 28px.
 
@@ -275,7 +275,7 @@ Responsive steps: at 1080px the product row goes 6 + 6, the lab's first row stac
 ### Named Rules
 **The Left Edge Rule.** Every heading, paragraph and action hangs from the container's left edge. No section is centred.
 
-**The Unequal Bento Rule.** Each bento row uses a different split (8/4, 12, 7/5, 4/4/4) and each tile carries a different kind of evidence (screenshot, phone, table, toggles, diagram, voice lines), so even the equal 4/4/4 row never reads as a card set.
+**The Unequal Bento Rule.** Each bento row uses a different split (8/4, 12, 5/7, 7/5, 4/4/4) and each tile carries a different kind of evidence (screenshot, phone, table, toggles, diagram, voice lines), so even the equal 4/4/4 row never reads as a card set.
 
 ## Elevation & Depth
 
@@ -399,7 +399,7 @@ Generated from `tools/projects_content.py`, styled by `css/project.css`, same to
 - **Do** keep the ground at Bench Black (#0a0b09) and the type at Off-White (#f2f4ec), and derive secondary text and lines from the off-white at 68%, 52%, 15% or 8%.
 - **Do** give lime a job every time it appears: an action, a live or current state, a measured highlight, selection or focus.
 - **Do** fill tiles with real screenshots or small working fragments, and mark any simulated fragment with the mono demo tag.
-- **Do** vary bento spans from row to row (8/4, 12, 7/5, 4/4/4) and give each tile a different kind of evidence.
+- **Do** vary bento spans from row to row (8/4, 12, 5/7, 7/5, 4/4/4) and give each tile a different kind of evidence.
 - **Do** separate surfaces with hairlines and the bench, tile and control black steps before reaching for a shadow; keep shadows for objects floating over images.
 - **Do** run every transition on cubic-bezier(0.16, 1, 0.3, 1), reveal each element once, and show everything static under reduced motion.
 - **Do** set numbers, years and codes in Fragment Mono with tabular numerals.
