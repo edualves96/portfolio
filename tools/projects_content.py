@@ -365,7 +365,7 @@ PROJECTS = {
             (("Under the hood", "Por dentro"), [
                 ("specs", [
                     (("App", "App"), ("Next.js with React and TypeScript, exported as static pages, so the prototype runs without a server", "Next.js com React e TypeScript, exportado em páginas estáticas, para o protótipo funcionar sem servidor")),
-                    (("Data", "Dados"), ("Sample data plus a small store in the browser. All the screens read from it, so what staff change shows up on the public pages too, and one button puts it back to the start", "Dados de exemplo e um pequeno armazém no browser. Todos os ecrãs leem dele, por isso o que a equipa altera aparece também nas páginas públicas, e um botão volta a pôr tudo como no início")),
+                    (("Data", "Dados"), ("Sample data plus a small store in the browser. An inspection recorded by staff shows up on the car's public page, and one button puts everything back to the start", "Dados de exemplo e um pequeno armazém no browser. Uma inspeção registada pela equipa aparece na página pública do carro, e um botão volta a pôr tudo como no início")),
                     (("Languages", "Línguas"), ("Portuguese and English from one dictionary, switchable on every screen", "Português e inglês a partir de um só dicionário, com troca em todos os ecrãs")),
                     (("Phone", "Telemóvel"), ("Designed for the phone first, installable, with the main actions within thumb's reach", "Desenhado primeiro para o telemóvel, instalável, com as ações principais ao alcance do polegar")),
                     (("Next", "A seguir"), ("A version with real accounts and a shared database has been started. It isn't public", "Já foi começada uma versão com contas reais e uma base de dados partilhada. Não é pública")),
@@ -451,7 +451,7 @@ PROJECTS = {
             ]),
             (("Under the hood", "Por dentro"), [
                 ("specs", [
-                    (("Mentors", "Mentores"), ("Each one is a persona plus the knowledge of its field, on top of one shared teaching method. Adding a mentor means adding a file", "Cada um é uma personagem com o conhecimento da sua área, sobre um método de ensino comum. Juntar um mentor é juntar um ficheiro")),
+                    (("Mentors", "Mentores"), ("Each one is a persona plus the knowledge of its field, on top of one shared teaching method. A new mentor is one file plus its texts in both languages", "Cada um é uma personagem com o conhecimento da sua área, sobre um método de ensino comum. Um novo mentor é um ficheiro mais os seus textos nas duas línguas")),
                     (("Claude API", "API Claude"), ("Streamed replies, with the mentor's instructions cached and shared between users so they aren't processed from scratch on every question", "Respostas em streaming, com as instruções do mentor em cache e partilhadas entre utilizadores, para não serem processadas do zero a cada pergunta")),
                     (("Limits", "Limites"), ("One database function reserves each question, so two quick messages can't both use the last one", "Uma só função na base de dados reserva cada pergunta, para duas mensagens rápidas não gastarem ambas a última")),
                     (("Data", "Dados"), ("Supabase, with every table closed to the public. The server reads and writes only for the signed-in user", "Supabase, com todas as tabelas fechadas ao público. O servidor só lê e escreve em nome do utilizador com sessão iniciada")),
