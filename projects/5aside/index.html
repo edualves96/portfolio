@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5aside · Eduardo Alves</title>
+  <meta name="description" content="A web app that runs a casual 5-a-side group: who&#x27;s coming on Thursday, who can fill in, how to split the sides and who still owes for the pitch. It&#x27;s in development, and you can already try the whole app in a demo.">
+  <meta name="theme-color" content="#0a0b09">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="5aside · Eduardo Alves">
+  <meta property="og:description" content="A web app that runs a casual 5-a-side group: who&#x27;s coming on Thursday, who can fill in, how to split the sides and who still owes for the pitch. It&#x27;s in development, and you can already try the whole app in a demo.">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Schibsted+Grotesk:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="../../css/project.css">
+</head>
+<body class="is-project">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="brand" href="../../" aria-label="Eduardo Alves, home" data-i18n-attr="aria-label:a.home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8.5 9.5h7M8.5 16h6M8.5 22.5h7M8.5 9.5v13" stroke="#0a0b09" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M18 22.5l4.25-13 4.25 13M19.6 17.6h5.3" stroke="#0a0b09" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        <span class="brand__name">Eduardo Alves</span>
+      </a>
+      <nav class="nav__links" aria-label="Sections" data-i18n-attr="aria-label:a.sections">
+        <span class="nav__pill" aria-hidden="true"></span>
+        <a href="../../#products" data-i18n="nav.products">Products</a>
+        <a href="../../#lab" data-i18n="nav.lab">Lab</a>
+        <a href="../../#job" data-i18n="nav.job">Day job</a>
+        <a href="../../#ai" data-i18n="nav.ai">AI</a>
+        <a href="../../#about" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="nav__end">
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:a.lang">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <a class="btn btn--lime btn--sm nav__cta" href="#contact" data-i18n="nav.cta">Let's talk</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+          <span class="sr" data-i18n="nav.menu">Menu</span>
+          <span class="menu-btn__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <a href="../../#products" data-i18n="nav.products">Products</a>
+      <a href="../../#lab" data-i18n="nav.lab">Lab</a>
+      <a href="../../#job" data-i18n="nav.job">Day job</a>
+      <a href="../../#ai" data-i18n="nav.ai">AI</a>
+      <a href="../../#about" data-i18n="nav.about">About</a>
+      <a href="#contact" data-i18n="nav.cta">Let's talk</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="proj-hero wrap">
+      <a class="proj-back" href="../../#lab"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.back">All work</span></a>
+      <h1 class="hero__title proj__title">5aside</h1>
+      <p class="proj__lead" data-i18n="pg.42">A web app that runs a casual 5-a-side group: who&#x27;s coming on Thursday, who can fill in, how to split the sides and who still owes for the pitch. It&#x27;s in development, and you can already try the whole app in a demo.</p>
+      <dl class="proj__facts">
+        <div><dt><span data-i18n="pg.1">Role</span></dt><dd><span data-i18n="pg.2">Personal project: product and code</span></dd></div>
+        <div><dt><span data-i18n="pg.3">Status</span></dt><dd><span data-i18n="pg.4">In development: foundations live at 5aside.site, the whole app in the demo</span></dd></div>
+        <div><dt><span data-i18n="pg.5">Runs</span></dt><dd><span data-i18n="pg.6">On phones and computers, from one web app</span></dd></div>
+        <div class="proj__stack"><dt data-i18n="proj.stack">Stack</dt><dd><ul class="chips"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>TanStack Router</li><li>TanStack Query</li><li>Tailwind CSS 4</li><li>PWA</li><li>Supabase</li><li>Cloudflare</li></ul></dd></div>
+      </dl>
+      <div class="proj__actions">
+        <a class="btn btn--lime" href="https://edualves96.github.io/peladinhas/" target="_blank" rel="noopener"><span data-i18n="pg.7">Try the demo (in Portuguese)</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a><a class="btn btn--ghost" href="#contact" data-i18n="proj.cta">Build something like this</a>
+      </div>
+    </header>
+
+    <figure class="proj-cover proj-cover--phones wrap" data-reveal>
+      <img class="proj-cover__phone" src="../../assets/projects/5aside/home.webp" width="600" height="1298" decoding="async" alt="5aside home: the next game has 6 of 10 players, four missing" data-i18n-attr="alt:pg.43">
+      <img class="proj-cover__phone" src="../../assets/projects/5aside/find.webp" width="600" height="1298" decoding="async" alt="Players near the pitch who are open to a game, each with an Invite button" data-i18n-attr="alt:pg.44">
+      <img class="proj-cover__phone" src="../../assets/projects/5aside/balance.webp" width="600" height="1298" decoding="async" alt="Two balanced sides of five, both averaging 6.6" data-i18n-attr="alt:pg.45">
+    </figure>
+
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.9">The idea</h2>
+      <div class="proj-sec__body">
+        <p data-i18n="pg.8">A weekly game usually lives in a WhatsApp group, where the same questions get buried: who&#x27;s coming, who can fill in, who paid for the pitch. 5aside answers them in one place. It has no chat on purpose: decisions happen in polls, and the banter stays on WhatsApp. A real group is lined up to be its first users.</p>
+      </div>
+    </section>
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.17">What you can do in the demo</h2>
+      <div class="proj-sec__body">
+        <ul class="proj-list">
+          <li data-i18n="pg.10">Answer Going, Maybe or Not going in one tap, and see how many players are still missing from the ten.</li>
+          <li data-i18n="pg.11">Short of players? Find people near the pitch who are open to a game, shown only with an approximate distance, and invite one or all of them.</li>
+          <li data-i18n="pg.12">Balance the sides from the captain&#x27;s scores: goalkeepers are split first, then players are swapped until the averages are close. Only the captain and the admin see the scores.</li>
+          <li data-i18n="pg.13">Settle things in a poll, from the date of the team dinner to a new kick-off time.</li>
+          <li data-i18n="pg.14">Split the cost of the pitch and mark who has paid. It only keeps track; the app never moves money.</li>
+          <li data-i18n="pg.15">Go through the whole start: create an account, create a team and invite players with a link.</li>
+        </ul>
+        <p class="proj-note" data-i18n="pg.16">The team and players in the demo are invented. Everything you do stays in your browser, nothing is sent, and one button puts it back to the start. The app is in Portuguese.</p>
+      </div>
+    </section>
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.28">Where it stands</h2>
+      <div class="proj-sec__body">
+        <div class="proj-table"><table>
+          <thead><tr><th scope="col"><span data-i18n="pg.18">Stage</span></th><th scope="col"><span data-i18n="pg.19">What&#x27;s in it</span></th></tr></thead>
+          <tbody>
+          <tr><th scope="row"><span data-i18n="pg.20">Live</span></th><td><span data-i18n="pg.21">5aside.site: sign-in and profile, installable on the phone, opens without a connection. Not open to new players yet</span></td></tr>
+          <tr><th scope="row"><span data-i18n="pg.22">In the demo</span></th><td><span data-i18n="pg.23">Teams, games and attendance, finding players, balancing sides, polls and pitch money, on sample data</span></td></tr>
+          <tr><th scope="row"><span data-i18n="pg.24">Next</span></th><td><span data-i18n="pg.25">Moving each of those to the real database, starting with teams, then reminders on the phone</span></td></tr>
+          <tr><th scope="row"><span data-i18n="pg.26">Later</span></th><td><span data-i18n="pg.27">A team subscription, matches against other teams and tournaments</span></td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </section>
+    <section class="proj-sec wrap" data-reveal>
+      <h2 class="proj-sec__title" data-i18n="pg.41">Under the hood</h2>
+      <div class="proj-sec__body">
+        <dl class="spec proj-spec">
+          <div><dt><span data-i18n="pg.29">App</span></dt><dd><span data-i18n="pg.30">React 19 and TypeScript as a single-page app with Vite and TanStack Router, so moving between screens never needs the server</span></dd></div>
+          <div><dt><span data-i18n="pg.31">Offline</span></dt><dd><span data-i18n="pg.32">A service worker stores the app on the device, and TanStack Query keeps the last known data in the browser&#x27;s own database</span></dd></div>
+          <div><dt><span data-i18n="pg.33">Sign-in</span></dt><dd><span data-i18n="pg.34">A 6-digit email code instead of a link: on iPhone an email link opens in Safari, which would leave the installed app signed out</span></dd></div>
+          <div><dt><span data-i18n="pg.35">Server</span></dt><dd><span data-i18n="pg.36">Supabase, with row-level security so each player can only read and change their own profile, and database tests that check it</span></dd></div>
+          <div><dt><span data-i18n="pg.37">Demo</span></dt><dd><span data-i18n="pg.38">The same app built in a second mode, with an in-browser store shaped like the planned tables. Screens read data through one layer, so each feature can move to the server on its own; the real build carries none of the demo</span></dd></div>
+          <div><dt><span data-i18n="pg.39">Quality</span></dt><dd><span data-i18n="pg.40">GitHub Actions runs the type check, linter, 36 unit tests and the database tests on every pull request; Cloudflare publishes the main branch</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="proj-gallery wrap" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" data-i18n="proj.gallery" data-reveal>Screens</h2>
+      <div class="shots">
+        <figure class="shot shot--wide" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: On a computer: the next game, what&#x27;s coming up and the open polls (demo)." data-i18n-attr="aria-label:pg.47">
+            <img src="../../assets/projects/5aside/desk-home.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.46">On a computer: the next game, what&#x27;s coming up and the open polls (demo).</figcaption>
+        </figure>
+        <figure class="shot shot--wide" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: The team as the captain sees it, with each player&#x27;s score (demo)." data-i18n-attr="aria-label:pg.49">
+            <img src="../../assets/projects/5aside/desk-team.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.48">The team as the captain sees it, with each player&#x27;s score (demo).</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Four players short for Thursday (demo)." data-i18n-attr="aria-label:pg.51">
+            <img src="../../assets/projects/5aside/home.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.50">Four players short for Thursday (demo).</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Finding players near the pitch (demo)." data-i18n-attr="aria-label:pg.53">
+            <img src="../../assets/projects/5aside/find.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.52">Finding players near the pitch (demo).</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Ten confirmed, four of them guests (demo)." data-i18n-attr="aria-label:pg.55">
+            <img src="../../assets/projects/5aside/game.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.54">Ten confirmed, four of them guests (demo).</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Balanced sides: 6.6 against 6.6 (demo)." data-i18n-attr="aria-label:pg.57">
+            <img src="../../assets/projects/5aside/balance.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.56">Balanced sides: 6.6 against 6.6 (demo).</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: A poll for the team dinner (demo)." data-i18n-attr="aria-label:pg.59">
+            <img src="../../assets/projects/5aside/poll.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.58">A poll for the team dinner (demo).</figcaption>
+        </figure>
+        <figure class="shot shot--phone" data-reveal>
+          <button class="shot__btn" type="button" data-lightbox aria-label="Enlarge: Who has paid for the pitch, and the planned team subscription. Nothing is charged in the demo." data-i18n-attr="aria-label:pg.61">
+            <img src="../../assets/projects/5aside/money.webp" width="600" height="1298" loading="lazy" decoding="async" alt="">
+            <span class="shot__zoom" aria-hidden="true"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg></span>
+          </button>
+          <figcaption data-i18n="pg.60">Who has paid for the pitch, and the planned team subscription. Nothing is charged in the demo.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <nav class="proj-next wrap" aria-label="More projects" data-i18n-attr="aria-label:proj.more">
+      <a class="proj-next__card" href="../findyourclub/"><span class="proj-next__dir"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg><span data-i18n="proj.prev">Previous</span></span><span class="proj-next__name">FindYourClub</span></a>
+      <a class="proj-next__card proj-next__card--next" href="../hands-3d/"><span class="proj-next__dir"><span data-i18n="proj.next">Next</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span><span class="proj-next__name">Hands 3D</span></a>
+    </nav>
+  </main>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact__inner">
+      <h2 id="contact-title" data-i18n="contact.title">Have a product in mind?</h2>
+      <p class="contact__sub" data-i18n="contact.sub">Tell me what you want to build. I'll come back with questions, a plan and an honest estimate.</p>
+      <div class="contact__actions">
+        <a class="btn btn--ink" id="mail-link" href="#contact" data-u="eduardo1996alves" data-d="gmail.com">
+          <svg class="i" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3.5" width="12" height="9" rx="1.5"/><path d="M2.5 4.5L8 9l5.5-4.5"/></svg>
+          <span data-i18n="contact.email">Send an email</span>
+        </a>
+        <button class="copy" type="button" id="copy-mail" aria-live="polite">
+          <span class="copy__addr">eduardo1996alves [at] gmail.com</span>
+          <span class="copy__state">
+            <svg class="i copy__icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M3 10.5V3.5A1 1 0 0 1 4 2.5h7"/></svg>
+            <svg class="i copy__done" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>
+            <span class="copy__label" data-i18n="contact.copy">Copy</span>
+          </span>
+        </button>
+      </div>
+      <ul class="contact__links">
+        <li><a href="https://www.linkedin.com/in/eduardo-alves-308007253/" target="_blank" rel="noopener">LinkedIn<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></li>
+        <li><a href="../../assets/cv/Eduardo-Alves-CV-EN.pdf" download data-i18n-attr="href:cv.href"><span data-i18n="cv.short">CV (PDF)</span><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10"/></svg></a></li>
+        <li><a href="https://github.com/edualves96" target="_blank" rel="noopener">GitHub<svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© 2026 Eduardo Alves</p>
+      <p>Leiria, Portugal&nbsp;· <time id="clock">--:--</time></p>
+      <p data-i18n="footer.built">Hand-built with HTML, CSS and JavaScript.</p>
+      <a href="#top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Screenshot" data-i18n-attr="aria-label:proj.lightbox">
+    <figure class="lightbox__fig">
+      <figcaption class="lightbox__cap"></figcaption>
+    </figure>
+    <div class="lightbox__bar">
+      <span class="lightbox__count"></span>
+      <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous screenshot" data-i18n-attr="aria-label:proj.lbPrev"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7 4L3 8l4 4"/></svg></button>
+      <button class="lightbox__btn lightbox__next" type="button" aria-label="Next screenshot" data-i18n-attr="aria-label:proj.lbNext"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+      <button class="lightbox__btn lightbox__close" type="button" aria-label="Close" data-i18n-attr="aria-label:proj.lbClose"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+    </div>
+  </dialog>
+
+  <script src="../../js/i18n.js"></script>
+  <script>window.I18N_PT_PAGE = {"meta.title": "5aside · Eduardo Alves", "meta.desc": "Uma app web que organiza um grupo de futebol de 5 entre amigos: quem vai na quinta, quem pode completar a equipa, como dividir os lados e quem ainda deve o campo. Está em desenvolvimento, e já podes experimentar a app inteira numa demonstração.", "cv.href": "../../assets/cv/Eduardo-Alves-CV-PT.pdf", "pg.1": "Papel", "pg.2": "Projeto pessoal: produto e código", "pg.3": "Estado", "pg.4": "Em desenvolvimento: bases no ar em 5aside.site, a app inteira na demonstração", "pg.5": "Corre", "pg.6": "Em telemóveis e computadores, a partir de uma só app web", "pg.7": "Experimentar a demo", "pg.8": "Um jogo semanal costuma viver num grupo de WhatsApp, onde as mesmas perguntas se perdem: quem vai, quem pode completar, quem pagou o campo. O 5aside responde-lhes num só sítio. Não tem chat de propósito: as decisões tomam-se em sondagens e a conversa fica no WhatsApp. Já há um grupo real à espera para ser o primeiro a usá-lo.", "pg.9": "A ideia", "pg.10": "Responder Vou, Talvez ou Não vou num toque e ver quantos jogadores ainda faltam para os dez.", "pg.11": "Falta gente? Encontrar pessoas perto do campo abertas para jogo, só com a distância aproximada, e convidar uma ou todas.", "pg.12": "Equilibrar as equipas a partir das pontuações do capitão: primeiro separam-se os guarda-redes, depois trocam-se jogadores até as médias ficarem próximas. Só o capitão e o admin veem as pontuações.", "pg.13": "Decidir em sondagens, da data do jantar da equipa a uma nova hora de jogo.", "pg.14": "Dividir o custo do campo e marcar quem já pagou. Só regista; a app nunca mexe em dinheiro.", "pg.15": "Fazer o percurso inicial completo: criar conta, criar uma equipa e convidar jogadores com um link.", "pg.16": "A equipa e os jogadores da demonstração são inventados. Tudo o que fizeres fica no teu browser, nada é enviado, e um botão volta a pôr tudo como no início.", "pg.17": "O que podes fazer na demonstração", "pg.18": "Fase", "pg.19": "O que inclui", "pg.20": "No ar", "pg.21": "5aside.site: entrada e perfil, instalável no telemóvel, abre sem ligação. Ainda não está aberto a novos jogadores", "pg.22": "Na demonstração", "pg.23": "Equipas, jogos e presenças, encontrar jogadores, equilibrar equipas, sondagens e contas do campo, com dados de exemplo", "pg.24": "A seguir", "pg.25": "Passar cada uma dessas partes para a base de dados real, a começar pelas equipas, e depois lembretes no telemóvel", "pg.26": "Mais tarde", "pg.27": "Uma subscrição por equipa, jogos contra outras equipas e torneios", "pg.28": "Em que ponto está", "pg.29": "App", "pg.30": "React 19 e TypeScript numa single-page app com Vite e TanStack Router, para mudar de ecrã nunca depender do servidor", "pg.31": "Offline", "pg.32": "Um service worker guarda a app no aparelho, e o TanStack Query mantém os últimos dados conhecidos na base de dados do browser", "pg.33": "Entrada", "pg.34": "Um código de 6 dígitos por email em vez de um link: no iPhone, o link do email abre no Safari e a app instalada continuava sem sessão", "pg.35": "Servidor", "pg.36": "Supabase, com segurança por linha para cada jogador só ler e alterar o próprio perfil, e testes à base de dados que o confirmam", "pg.37": "Demonstração", "pg.38": "A mesma app compilada num segundo modo, com dados no browser organizados como as tabelas planeadas. Os ecrãs leem os dados através de uma só camada, por isso cada funcionalidade pode passar para o servidor à sua vez; a versão real não leva nada da demonstração", "pg.39": "Qualidade", "pg.40": "O GitHub Actions corre a verificação de tipos, o linter, 36 testes unitários e os testes à base de dados em cada pull request; o Cloudflare publica o ramo principal", "pg.41": "Por dentro", "pg.42": "Uma app web que organiza um grupo de futebol de 5 entre amigos: quem vai na quinta, quem pode completar a equipa, como dividir os lados e quem ainda deve o campo. Está em desenvolvimento, e já podes experimentar a app inteira numa demonstração.", "pg.43": "Início do 5aside: o próximo jogo tem 6 de 10 jogadores, faltam quatro", "pg.44": "Jogadores perto do campo abertos para jogo, cada um com um botão Convidar", "pg.45": "Duas equipas de cinco equilibradas, ambas com média de 6,6", "pg.46": "No computador: o próximo jogo, o que vem a seguir e as sondagens abertas (demonstração).", "pg.47": "Ampliar: No computador: o próximo jogo, o que vem a seguir e as sondagens abertas (demonstração).", "pg.48": "A equipa vista pelo capitão, com a pontuação de cada jogador (demonstração).", "pg.49": "Ampliar: A equipa vista pelo capitão, com a pontuação de cada jogador (demonstração).", "pg.50": "Faltam quatro jogadores para quinta-feira (demonstração).", "pg.51": "Ampliar: Faltam quatro jogadores para quinta-feira (demonstração).", "pg.52": "Encontrar jogadores perto do campo (demonstração).", "pg.53": "Ampliar: Encontrar jogadores perto do campo (demonstração).", "pg.54": "Dez confirmados, quatro deles convidados (demonstração).", "pg.55": "Ampliar: Dez confirmados, quatro deles convidados (demonstração).", "pg.56": "Equipas equilibradas: 6,6 contra 6,6 (demonstração).", "pg.57": "Ampliar: Equipas equilibradas: 6,6 contra 6,6 (demonstração).", "pg.58": "Uma sondagem para o jantar da equipa (demonstração).", "pg.59": "Ampliar: Uma sondagem para o jantar da equipa (demonstração).", "pg.60": "Quem já pagou o campo, e a subscrição de equipa planeada. Na demonstração nada é cobrado.", "pg.61": "Ampliar: Quem já pagou o campo, e a subscrição de equipa planeada. Na demonstração nada é cobrado."};</script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

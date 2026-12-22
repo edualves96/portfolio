@@ -339,7 +339,7 @@ Compact, pill-shaped and confident.
 - **Tile anatomy:** title, role in off-white 52%, description in off-white 68% (56ch), an optional fact led by the square mark, stack chips, then the text link. Media sits below or beside the body and pins to the bottom.
 - **Media hover:** screenshots scale to 1.025 over 1.4s; the phone screenshot rises 10px.
 - **Links row:** every tile ends with a row holding the "See the project" pill (off-white 6% fill and strong ring, turning off-white with ink text on hover) and, for live products, the underlined site link.
-- **Wide tiles:** FindYourClub (Products) and Gatebreaker 3D (Lab) span the full grid with the body on the left (5fr) and media on the right (7fr); Gatebreaker's media is three phone screens at the tile radius, the outer two dropped 36px, cut off by the tile's bottom edge.
+- **Wide tiles:** FindYourClub (Products), 5aside and Gatebreaker 3D (Lab) span the full grid with the body on the left (5fr) and media on the right (7fr); the two Lab ones show three phone screens at the tile radius, the outer two dropped 36px, cut off by the tile's bottom edge.
 
 ### Navigation
 - **Layout:** sticky, 64px tall (60px at 560px and below), three columns: monogram and name left, link group centred, language toggle and small lime "Let's talk" right.

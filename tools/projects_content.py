@@ -8,7 +8,7 @@ Body blocks: ("p", pair) | ("ul", [pair, ...]) | ("specs", [(pair_label, pair_va
 Gallery items: {"src", "w", "h", "kind": "wide" | "phone", "cap": pair}
 """
 
-ORDER = ["ezluga", "upcc", "findyourclub", "hands-3d", "football-bets", "gatebreaker-3d", "homecontrol", "hand-gestures", "drive-helper"]
+ORDER = ["ezluga", "upcc", "findyourclub", "5aside", "hands-3d", "football-bets", "gatebreaker-3d", "homecontrol", "hand-gestures", "drive-helper"]
 
 PROJECTS = {
     # ------------------------------------------------------------------ EZLuga
@@ -213,6 +213,87 @@ PROJECTS = {
             {"src": "create.webp", "w": 1280, "h": 720, "kind": "wide", "cap": ("Posting an opportunity.", "Publicar uma oportunidade.")},
             {"src": "store.webp", "w": 1280, "h": 720, "kind": "wide", "cap": ("The store: four ranks and what each one unlocks.", "A loja: quatro ranks e o que cada um desbloqueia.")},
             {"src": "soon.webp", "w": 1280, "h": 632, "kind": "wide", "cap": ("The early-access page used before launch.", "A página de acesso antecipado usada antes do lançamento.")},
+        ],
+    },
+
+    # ------------------------------------------------------------------ 5aside
+    "5aside": {
+        "name": "5aside",
+        "section": "lab",
+        "live": ("https://edualves96.github.io/peladinhas/", ("Try the demo (in Portuguese)", "Experimentar a demo")),
+        "lead": (
+            "A web app that runs a casual 5-a-side group: who's coming on Thursday, who can fill in, how to split the sides and who still owes for the pitch. It's in development, and you can already try the whole app in a demo.",
+            "Uma app web que organiza um grupo de futebol de 5 entre amigos: quem vai na quinta, quem pode completar a equipa, como dividir os lados e quem ainda deve o campo. Está em desenvolvimento, e já podes experimentar a app inteira numa demonstração.",
+        ),
+        "facts": [
+            (("Role", "Papel"), ("Personal project: product and code", "Projeto pessoal: produto e código")),
+            (("Status", "Estado"), ("In development: foundations live at 5aside.site, the whole app in the demo", "Em desenvolvimento: bases no ar em 5aside.site, a app inteira na demonstração")),
+            (("Runs", "Corre"), ("On phones and computers, from one web app", "Em telemóveis e computadores, a partir de uma só app web")),
+        ],
+        "stack": ["React 19", "TypeScript", "Vite", "TanStack Router", "TanStack Query", "Tailwind CSS 4", "PWA", "Supabase", "Cloudflare"],
+        "cover": {"phones": [
+            {"src": "home.webp", "alt": ("5aside home: the next game has 6 of 10 players, four missing", "Início do 5aside: o próximo jogo tem 6 de 10 jogadores, faltam quatro")},
+            {"src": "find.webp", "alt": ("Players near the pitch who are open to a game, each with an Invite button", "Jogadores perto do campo abertos para jogo, cada um com um botão Convidar")},
+            {"src": "balance.webp", "alt": ("Two balanced sides of five, both averaging 6.6", "Duas equipas de cinco equilibradas, ambas com média de 6,6")},
+        ], "w": 600, "h": 1298},
+        "sections": [
+            (("The idea", "A ideia"), [
+                ("p", (
+                    "A weekly game usually lives in a WhatsApp group, where the same questions get buried: who's coming, who can fill in, who paid for the pitch. 5aside answers them in one place. It has no chat on purpose: decisions happen in polls, and the banter stays on WhatsApp. A real group is lined up to be its first users.",
+                    "Um jogo semanal costuma viver num grupo de WhatsApp, onde as mesmas perguntas se perdem: quem vai, quem pode completar, quem pagou o campo. O 5aside responde-lhes num só sítio. Não tem chat de propósito: as decisões tomam-se em sondagens e a conversa fica no WhatsApp. Já há um grupo real à espera para ser o primeiro a usá-lo.",
+                )),
+            ]),
+            (("What you can do in the demo", "O que podes fazer na demonstração"), [
+                ("ul", [
+                    ("Answer Going, Maybe or Not going in one tap, and see how many players are still missing from the ten.",
+                     "Responder Vou, Talvez ou Não vou num toque e ver quantos jogadores ainda faltam para os dez."),
+                    ("Short of players? Find people near the pitch who are open to a game, shown only with an approximate distance, and invite one or all of them.",
+                     "Falta gente? Encontrar pessoas perto do campo abertas para jogo, só com a distância aproximada, e convidar uma ou todas."),
+                    ("Balance the sides from the captain's scores: goalkeepers are split first, then players are swapped until the averages are close. Only the captain and the admin see the scores.",
+                     "Equilibrar as equipas a partir das pontuações do capitão: primeiro separam-se os guarda-redes, depois trocam-se jogadores até as médias ficarem próximas. Só o capitão e o admin veem as pontuações."),
+                    ("Settle things in a poll, from the date of the team dinner to a new kick-off time.",
+                     "Decidir em sondagens, da data do jantar da equipa a uma nova hora de jogo."),
+                    ("Split the cost of the pitch and mark who has paid. It only keeps track; the app never moves money.",
+                     "Dividir o custo do campo e marcar quem já pagou. Só regista; a app nunca mexe em dinheiro."),
+                    ("Go through the whole start: create an account, create a team and invite players with a link.",
+                     "Fazer o percurso inicial completo: criar conta, criar uma equipa e convidar jogadores com um link."),
+                ]),
+                ("note", (
+                    "The team and players in the demo are invented. Everything you do stays in your browser, nothing is sent, and one button puts it back to the start. The app is in Portuguese.",
+                    "A equipa e os jogadores da demonstração são inventados. Tudo o que fizeres fica no teu browser, nada é enviado, e um botão volta a pôr tudo como no início.",
+                )),
+            ]),
+            (("Where it stands", "Em que ponto está"), [
+                ("table", {
+                    "head": [("Stage", "Fase"), ("What's in it", "O que inclui")],
+                    "rows": [
+                        [("Live", "No ar"), ("5aside.site: sign-in and profile, installable on the phone, opens without a connection. Not open to new players yet", "5aside.site: entrada e perfil, instalável no telemóvel, abre sem ligação. Ainda não está aberto a novos jogadores")],
+                        [("In the demo", "Na demonstração"), ("Teams, games and attendance, finding players, balancing sides, polls and pitch money, on sample data", "Equipas, jogos e presenças, encontrar jogadores, equilibrar equipas, sondagens e contas do campo, com dados de exemplo")],
+                        [("Next", "A seguir"), ("Moving each of those to the real database, starting with teams, then reminders on the phone", "Passar cada uma dessas partes para a base de dados real, a começar pelas equipas, e depois lembretes no telemóvel")],
+                        [("Later", "Mais tarde"), ("A team subscription, matches against other teams and tournaments", "Uma subscrição por equipa, jogos contra outras equipas e torneios")],
+                    ],
+                }),
+            ]),
+            (("Under the hood", "Por dentro"), [
+                ("specs", [
+                    (("App", "App"), ("React 19 and TypeScript as a single-page app with Vite and TanStack Router, so moving between screens never needs the server", "React 19 e TypeScript numa single-page app com Vite e TanStack Router, para mudar de ecrã nunca depender do servidor")),
+                    (("Offline", "Offline"), ("A service worker stores the app on the device, and TanStack Query keeps the last known data in the browser's own database", "Um service worker guarda a app no aparelho, e o TanStack Query mantém os últimos dados conhecidos na base de dados do browser")),
+                    (("Sign-in", "Entrada"), ("A 6-digit email code instead of a link: on iPhone an email link opens in Safari, which would leave the installed app signed out", "Um código de 6 dígitos por email em vez de um link: no iPhone, o link do email abre no Safari e a app instalada continuava sem sessão")),
+                    (("Server", "Servidor"), ("Supabase, with row-level security so each player can only read and change their own profile, and database tests that check it", "Supabase, com segurança por linha para cada jogador só ler e alterar o próprio perfil, e testes à base de dados que o confirmam")),
+                    (("Demo", "Demonstração"), ("The same app built in a second mode, with an in-browser store shaped like the planned tables. Screens read data through one layer, so each feature can move to the server on its own; the real build carries none of the demo", "A mesma app compilada num segundo modo, com dados no browser organizados como as tabelas planeadas. Os ecrãs leem os dados através de uma só camada, por isso cada funcionalidade pode passar para o servidor à sua vez; a versão real não leva nada da demonstração")),
+                    (("Quality", "Qualidade"), ("GitHub Actions runs the type check, linter, 36 unit tests and the database tests on every pull request; Cloudflare publishes the main branch", "O GitHub Actions corre a verificação de tipos, o linter, 36 testes unitários e os testes à base de dados em cada pull request; o Cloudflare publica o ramo principal")),
+                ]),
+            ]),
+        ],
+        "gallery": [
+            {"src": "desk-home.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("On a computer: the next game, what's coming up and the open polls (demo).", "No computador: o próximo jogo, o que vem a seguir e as sondagens abertas (demonstração).")},
+            {"src": "desk-team.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The team as the captain sees it, with each player's score (demo).", "A equipa vista pelo capitão, com a pontuação de cada jogador (demonstração).")},
+            {"src": "home.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Four players short for Thursday (demo).", "Faltam quatro jogadores para quinta-feira (demonstração).")},
+            {"src": "find.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Finding players near the pitch (demo).", "Encontrar jogadores perto do campo (demonstração).")},
+            {"src": "game.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Ten confirmed, four of them guests (demo).", "Dez confirmados, quatro deles convidados (demonstração).")},
+            {"src": "balance.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Balanced sides: 6.6 against 6.6 (demo).", "Equipas equilibradas: 6,6 contra 6,6 (demonstração).")},
+            {"src": "poll.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("A poll for the team dinner (demo).", "Uma sondagem para o jantar da equipa (demonstração).")},
+            {"src": "money.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Who has paid for the pitch, and the planned team subscription. Nothing is charged in the demo.", "Quem já pagou o campo, e a subscrição de equipa planeada. Na demonstração nada é cobrado.")},
         ],
     },
 

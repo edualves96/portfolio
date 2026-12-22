@@ -32,7 +32,7 @@ The email address is assembled in `js/main.js` from `data-u` and `data-d` on the
 
 ## Project pages
 
-Each project has its own page at `projects/<name>/` (EZLuga, upcc.pt, FindYourClub, Hands 3D, Football Bets, HomeControl, Hand Gestures, Drive Helper), linked from the home page tiles.
+Each project has its own page at `projects/<name>/` (EZLuga, upcc.pt, FindYourClub, 5aside, Hands 3D, Football Bets, Gatebreaker 3D, HomeControl, Hand Gestures, Drive Helper), linked from the home page tiles.
 
 The pages are generated: don't edit `projects/*/index.html` by hand.
 
@@ -40,7 +40,7 @@ The pages are generated: don't edit `projects/*/index.html` by hand.
 - Layout: `tools/build_projects.py` (markup) and `css/project.css` (styles).
 - Screenshots: `assets/projects/<name>/` as WebP.
 
-After any change, regenerate all eight pages:
+After any change, regenerate all the pages:
 
 ```
 python -I tools/build_projects.py
