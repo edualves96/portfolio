@@ -81,7 +81,7 @@ window.I18N_PT = {
   "vtc.role": "Protótipo interativo",
   "vtc.desc": "Um conceito para vender um carro entre particulares sem nunca conhecer o comprador. O protótipo cobre o site público, o painel do vendedor e a área interna da equipa, tudo com dados de exemplo.",
   "vtc.open": "Abrir o protótipo",
-  "vtc.alt": "Protótipo do Vende o Teu Carro: uma venda desenhada como saídas de autoestrada numeradas, com dados de exemplo",
+  "vtc.alt": "Protótipo do Vende o Teu Carro no telemóvel: um carro tapado numa sala escura, por cima das palavras Vende o teu carro, nunca conheces o comprador",
   "aim.role": "MVP a funcionar\u00a0· ainda por lançar",
   "aim.desc": "Mentores de IA especializados para quem tem uma ideia de software e não programa. O mentor planeia o passo seguinte, escreve um prompt para a IA que a pessoa já usa e revê o que ela devolve. Não escreve a aplicação por ela.",
   "aim.alt": "Página inicial do AI Mentoring: construa por si, com instruções de um profissional, em quatro passos numerados",

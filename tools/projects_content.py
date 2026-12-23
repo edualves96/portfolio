@@ -312,11 +312,7 @@ PROJECTS = {
             (("Runs", "Corre"), ("In the browser, installable on the phone", "No browser, instalável no telemóvel")),
         ],
         "stack": ["Next.js 16", "React 19", "TypeScript", "PWA", "GitHub Pages"],
-        "cover": {"phones": [
-            {"src": "home.webp", "alt": ("Home page of the prototype: sell your car, never meet the buyer", "Página inicial do protótipo: vende o teu carro, nunca conheces o comprador")},
-            {"src": "sale.webp", "alt": ("The seller's dashboard, with the sale drawn as numbered motorway exits", "O painel do vendedor, com a venda desenhada como saídas de autoestrada numeradas")},
-            {"src": "car.webp", "alt": ("A sample car page with its price and a button to book a visit", "Página de um carro de exemplo, com o preço e um botão para marcar visita")},
-        ], "w": 600, "h": 1298},
+        "cover": {"src": "desk-home.webp", "w": 1600, "h": 1000, "alt": ("Home page of the prototype: a car under a fitted cover in a dark, wood-panelled room, with the words “Sell your car. Never meet the buyer.”", "Página inicial do protótipo: um carro tapado numa sala escura forrada a madeira, com as palavras «Vende o teu carro. Nunca conheces o comprador.»")},
         "sections": [
             (("The idea", "A ideia"), [
                 ("p", (
@@ -328,10 +324,20 @@ PROJECTS = {
                     "O nome ainda é provisório.",
                 )),
             ]),
-            (("One sale, six exits", "Uma venda, seis saídas"), [
+            (("A quiet room", "Uma sala calma"), [
                 ("p", (
-                    "The look comes from Portuguese motorway signs at night: dark asphalt, navy panels and numbered exits. The numbering does a job. A sale has six steps, each one is an exit, and the public site, the seller and the staff all use the same numbers.",
-                    "O aspeto vem da sinalização das autoestradas portuguesas à noite: asfalto escuro, painéis azuis e saídas numeradas. A numeração tem uma função. Uma venda tem seis passos, cada um é uma saída, e o site público, o vendedor e a equipa usam todos os mesmos números.",
+                    "The car waits under a fitted cover in a dark room while someone else deals with the buyer. That picture sets the whole design: the main screens keep to one picture, one short sentence and one next step, with the details a press away.",
+                    "O carro espera tapado numa sala escura enquanto outra pessoa trata do comprador. É essa imagem que define o design: os ecrãs principais ficam-se por uma imagem, uma frase curta e um passo seguinte, com os detalhes à distância de um toque.",
+                )),
+                ("p", (
+                    "The first version was built around motorway signs and numbered exits. The redesign dropped all of that to say less on every screen. The staff area uses the same lettering on a light ground, because people read tables and fill in forms there for hours.",
+                    "A primeira versão partia das placas de autoestrada e de saídas numeradas. O novo design deixou tudo isso para trás para dizer menos em cada ecrã. A área da equipa usa as mesmas letras sobre fundo claro, porque ali leem-se tabelas e preenchem-se formulários durante horas.",
+                )),
+            ]),
+            (("One sale, six steps", "Uma venda, seis passos"), [
+                ("p", (
+                    "The seller and the staff follow the same six steps, so both always know where a sale stands.",
+                    "O vendedor e a equipa seguem os mesmos seis passos, por isso ambos sabem sempre em que ponto está a venda.",
                 )),
                 ("flow", [
                     (("Call", "Chamada"), ("The owner asks for a call to talk about the car.", "O dono pede uma chamada para falar do carro.")),
@@ -348,24 +354,25 @@ PROJECTS = {
                      "Pedir uma chamada, filtrar os carros de exemplo, abrir um e marcar visita, fazer uma pergunta ou uma proposta."),
                     ("Create a seller account: the form checks that the tax number (NIF) is well formed and turns away company numbers.",
                      "Criar uma conta de vendedor: o formulário verifica se o NIF está bem formado e recusa números de empresas."),
-                    ("Follow a sale as the owner, with its current exit, views, visits and offers.",
-                     "Acompanhar uma venda como dono, com a saída em que está, visualizações, visitas e propostas."),
-                    ("Work as staff: move cars from exit to exit, log calls, book visits in the calendar and undo a step taken by mistake.",
-                     "Trabalhar como equipa: passar carros de saída em saída, registar chamadas, marcar visitas na agenda e desfazer um passo dado por engano."),
+                    ("Follow a sale as the owner: the step it's on, how many people saw it, and an offer to accept or counter.",
+                     "Acompanhar uma venda como dono: o passo em que está, quantas pessoas a viram e uma proposta para aceitar ou contrapor."),
+                    ("Work as staff: move cars from step to step, log calls, book visits in the calendar and undo a step taken by mistake.",
+                     "Trabalhar como equipa: passar carros de um passo ao seguinte, registar chamadas, marcar visitas na agenda e desfazer um passo dado por engano."),
                     ("Fill in the inspection checklist and see it become the report buyers read on the car's page.",
                      "Preencher a lista de inspeção e vê-la tornar-se o relatório que os compradores leem na página do carro."),
                     ("Follow the built-in guided tour, which goes through all of it in about 15 minutes.",
                      "Seguir a visita guiada incluída, que passa por tudo em cerca de 15 minutos."),
                 ]),
                 ("note", (
-                    "This is a prototype, not a real service. The cars, people and figures are sample data, drawings stand in for the photos, and nobody receives the forms: what you type stays in your own browser. It opens in Portuguese, with an English switch at the top.",
-                    "Isto é um protótipo, não um serviço real. Os carros, as pessoas e os números são dados de exemplo, há desenhos no lugar das fotografias e ninguém recebe os formulários: o que escreveres fica no teu browser.",
+                    "This is a prototype, not a real service. The cars, people and figures are sample data, 3D renders stand in for the photos, and nobody receives the forms: what you type stays in your own browser. It opens in Portuguese, with an English switch at the top.",
+                    "Isto é um protótipo, não um serviço real. Os carros, as pessoas e os números são dados de exemplo, há imagens 3D no lugar das fotografias e ninguém recebe os formulários: o que escreveres fica no teu browser.",
                 )),
             ]),
             (("Under the hood", "Por dentro"), [
                 ("specs", [
                     (("App", "App"), ("Next.js with React and TypeScript, exported as static pages, so the prototype runs without a server", "Next.js com React e TypeScript, exportado em páginas estáticas, para o protótipo funcionar sem servidor")),
                     (("Data", "Dados"), ("Sample data plus a small store in the browser. An inspection recorded by staff shows up on the car's public page, and one button puts everything back to the start", "Dados de exemplo e um pequeno armazém no browser. Uma inspeção registada pela equipa aparece na página pública do carro, e um botão volta a pôr tudo como no início")),
+                    (("Pictures", "Imagens"), ("Covered cars in three body shapes, rendered in 3D with a small path tracer that runs in the browser. They are marked as provisional until there are real photos", "Carros tapados em três formas de carroçaria, gerados em 3D com um pequeno path tracer que corre no browser. Estão marcados como provisórios até haver fotografias reais")),
                     (("Languages", "Línguas"), ("Portuguese and English from one dictionary, switchable on every screen", "Português e inglês a partir de um só dicionário, com troca em todos os ecrãs")),
                     (("Phone", "Telemóvel"), ("Designed for the phone first, installable, with the main actions within thumb's reach", "Desenhado primeiro para o telemóvel, instalável, com as ações principais ao alcance do polegar")),
                     (("Next", "A seguir"), ("A version with real accounts and a shared database has been started. It isn't public", "Já foi começada uma versão com contas reais e uma base de dados partilhada. Não é pública")),
@@ -373,13 +380,13 @@ PROJECTS = {
             ]),
         ],
         "gallery": [
-            {"src": "desk-sale.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The seller's dashboard: where the sale is, and how the listing is doing (sample data).", "O painel do vendedor: em que ponto está a venda e como corre o anúncio (dados de exemplo).")},
-            {"src": "desk-board.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The staff board, with every car under its exit (sample data).", "O quadro da equipa, com cada carro na sua saída (dados de exemplo).")},
-            {"src": "desk-buy.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("Browsing cars, with the inspection result on each one (sample data).", "Procurar carros, com o resultado da inspeção em cada um (dados de exemplo).")},
-            {"src": "desk-car.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("A car's page. A drawing stands in for the photos (sample data).", "A página de um carro. Um desenho ocupa o lugar das fotografias (dados de exemplo).")},
+            {"src": "desk-sale.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The seller's page opens with what needs an answer: an offer to accept or counter (sample data).", "A página do vendedor abre com o que precisa de resposta: uma proposta para aceitar ou contrapor (dados de exemplo).")},
+            {"src": "desk-buy.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The cars for sale (sample data).", "Os carros à venda (dados de exemplo).")},
+            {"src": "desk-car.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("A car's page: the picture, the price and one button (sample data).", "A página de um carro: a imagem, o preço e um botão (dados de exemplo).")},
+            {"src": "desk-board.webp", "w": 1600, "h": 1000, "kind": "wide", "cap": ("The staff board, with every car under its current step (sample data).", "O quadro da equipa, com cada carro no passo em que está (dados de exemplo).")},
             {"src": "home.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("The home page on a phone.", "A página inicial no telemóvel.")},
-            {"src": "car.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("A car's page, with the visit button always in reach (sample data).", "A página de um carro, com o botão de visita sempre à mão (dados de exemplo).")},
-            {"src": "sell.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("Telling the company about the car, number plate first.", "Falar do carro à empresa, a começar pela matrícula.")},
+            {"src": "car.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("A car's page on a phone (sample data).", "A página de um carro no telemóvel (dados de exemplo).")},
+            {"src": "sale.webp", "w": 600, "h": 1298, "kind": "phone", "cap": ("How a sale is going: the step it's on and how many people saw it (sample data).", "Como corre uma venda: o passo em que está e quantas pessoas a viram (dados de exemplo).")},
         ],
     },
 
